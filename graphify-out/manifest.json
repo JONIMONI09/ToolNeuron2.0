@@ -1,0 +1,2672 @@
+{
+  "app/build.gradle.kts": {
+    "mtime": 1795983256.9655507,
+    "seen": 1795985141.3460734,
+    "ast_hash": "48a640f595dabd9b0c3fa784d7a347a5",
+    "semantic_hash": "48a640f595dabd9b0c3fa784d7a347a5"
+  },
+  "app/src/androidTest/java/com/dark/tool_neuron/ExampleInstrumentedTest.kt": {
+    "mtime": 1795983256.9663415,
+    "seen": 1795985141.346083,
+    "ast_hash": "5850f34a63893954d979f1ff5ccd17ff",
+    "semantic_hash": "5850f34a63893954d979f1ff5ccd17ff"
+  },
+  "app/src/androidTest/java/com/dark/tool_neuron/ExtraHardeningTest.kt": {
+    "mtime": 1795983256.9666386,
+    "seen": 1795985141.3460867,
+    "ast_hash": "e471ef2be606665c77b0ea57eb351f50",
+    "semantic_hash": "e471ef2be606665c77b0ea57eb351f50"
+  },
+  "app/src/androidTest/java/com/dark/tool_neuron/GgufBackendDeviceTest.kt": {
+    "mtime": 1795983256.9666386,
+    "seen": 1795985141.3460894,
+    "ast_hash": "6eb1fbb58f48e9548b2193088da7a155",
+    "semantic_hash": "6eb1fbb58f48e9548b2193088da7a155"
+  },
+  "app/src/androidTest/java/com/dark/tool_neuron/InstalledModelsEmptyStateTest.kt": {
+    "mtime": 1795983256.9666386,
+    "seen": 1795985141.3460917,
+    "ast_hash": "8f44deb9d7363511262adb09814f4f83",
+    "semantic_hash": "8f44deb9d7363511262adb09814f4f83"
+  },
+  "app/src/androidTest/java/com/dark/tool_neuron/PhaseFourDepthTest.kt": {
+    "mtime": 1795983256.9666386,
+    "seen": 1795985141.3460946,
+    "ast_hash": "21752aae8263fec8940947c5d860e277",
+    "semantic_hash": "21752aae8263fec8940947c5d860e277"
+  },
+  "app/src/androidTest/java/com/dark/tool_neuron/PhaseOneSecurityTest.kt": {
+    "mtime": 1795983256.9666386,
+    "seen": 1795985141.3460977,
+    "ast_hash": "d03046628bb6d2f08ed9f0cb6da63dbc",
+    "semantic_hash": "d03046628bb6d2f08ed9f0cb6da63dbc"
+  },
+  "app/src/androidTest/java/com/dark/tool_neuron/PhaseThreeHardeningTest.kt": {
+    "mtime": 1795983256.9666386,
+    "seen": 1795985141.3460999,
+    "ast_hash": "ff0a47f673c7dfab49314dc3061d84fa",
+    "semantic_hash": "ff0a47f673c7dfab49314dc3061d84fa"
+  },
+  "app/src/androidTest/java/com/dark/tool_neuron/PhaseTwoIntegrityTest.kt": {
+    "mtime": 1795983256.9666386,
+    "seen": 1795985141.3461025,
+    "ast_hash": "d6d1681ccecb476af364ee97dd483bab",
+    "semantic_hash": "d6d1681ccecb476af364ee97dd483bab"
+  },
+  "app/src/androidTest/java/com/dark/tool_neuron/PrefsPersistenceTest.kt": {
+    "mtime": 1795983256.9666386,
+    "seen": 1795985141.346105,
+    "ast_hash": "f65db3fb486007884a92e2f257e4dda8",
+    "semantic_hash": "f65db3fb486007884a92e2f257e4dda8"
+  },
+  "app/src/androidTest/java/com/dark/tool_neuron/ResilienceTest.kt": {
+    "mtime": 1795983256.9666386,
+    "seen": 1795985141.3461077,
+    "ast_hash": "26e4ce76332d9bc957ebd64229ac94c4",
+    "semantic_hash": "26e4ce76332d9bc957ebd64229ac94c4"
+  },
+  "app/src/main/java/com/dark/tool_neuron/TNApplication.kt": {
+    "mtime": 1795983256.9715052,
+    "seen": 1795985141.3461108,
+    "ast_hash": "0d4019cf0827f153f0afe41a66af8e03",
+    "semantic_hash": "0d4019cf0827f153f0afe41a66af8e03"
+  },
+  "app/src/main/java/com/dark/tool_neuron/activity/ColorShowcaseActivity.kt": {
+    "mtime": 1795983256.9720316,
+    "seen": 1795985141.346113,
+    "ast_hash": "e8a28a6802c143f10b5ff3ba47a4bb17",
+    "semantic_hash": "e8a28a6802c143f10b5ff3ba47a4bb17"
+  },
+  "app/src/main/java/com/dark/tool_neuron/activity/MainActivity.kt": {
+    "mtime": 1795983256.9723408,
+    "seen": 1795985141.3461156,
+    "ast_hash": "12296249e54e27735a87eda869c18b5f",
+    "semantic_hash": "12296249e54e27735a87eda869c18b5f"
+  },
+  "app/src/main/java/com/dark/tool_neuron/activity/TempActivity.kt": {
+    "mtime": 1795983256.9723408,
+    "seen": 1795985141.346118,
+    "ast_hash": "e5f899b27ccbfe2c7a08caa1984eb59f",
+    "semantic_hash": "e5f899b27ccbfe2c7a08caa1984eb59f"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/AccessibilityGuard.kt": {
+    "mtime": 1795983256.9723408,
+    "seen": 1795985141.3461199,
+    "ast_hash": "44daf26d83e4ea4b6c74819e2e04e8fd",
+    "semantic_hash": "44daf26d83e4ea4b6c74819e2e04e8fd"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/AppKeyStore.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461223,
+    "ast_hash": "6377575d50c30c15c3abaeeded1d1875",
+    "semantic_hash": "6377575d50c30c15c3abaeeded1d1875"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/AppLockObserver.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.346125,
+    "ast_hash": "dda3b71f453a812ae2b0994fcb7b04e8",
+    "semantic_hash": "dda3b71f453a812ae2b0994fcb7b04e8"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/AppPreferences.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461268,
+    "ast_hash": "9849b21346e68b412c00bba3f7255117",
+    "semantic_hash": "9849b21346e68b412c00bba3f7255117"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/AuthState.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461294,
+    "ast_hash": "e8af5e02da723ecd2c88d1f7d3d9d9fc",
+    "semantic_hash": "e8af5e02da723ecd2c88d1f7d3d9d9fc"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/NativeIntegrity.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461318,
+    "ast_hash": "a3d2bca0b21ab16a38501b9cafd32d82",
+    "semantic_hash": "a3d2bca0b21ab16a38501b9cafd32d82"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/PinStrength.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461344,
+    "ast_hash": "5fc9bdadec5fc9e3b98f1828014d1526",
+    "semantic_hash": "5fc9bdadec5fc9e3b98f1828014d1526"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/RootGuard.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461373,
+    "ast_hash": "93e9673a7b1b0d21ba6c641781bfbd33",
+    "semantic_hash": "93e9673a7b1b0d21ba6c641781bfbd33"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/SecurityManager.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461397,
+    "ast_hash": "dfd79f62768ef9a9e90508ae3924aa27",
+    "semantic_hash": "dfd79f62768ef9a9e90508ae3924aa27"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/SecurityModule.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.346142,
+    "ast_hash": "8388c828ab87a247e9d42a694ed922be",
+    "semantic_hash": "8388c828ab87a247e9d42a694ed922be"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/SessionHolder.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461442,
+    "ast_hash": "4d4230cbadba337e8e858e5640240692",
+    "semantic_hash": "4d4230cbadba337e8e858e5640240692"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/SocBucket.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461468,
+    "ast_hash": "3904fa16e10703d9a0a0aa8983040f8d",
+    "semantic_hash": "3904fa16e10703d9a0a0aa8983040f8d"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/ThemeController.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461492,
+    "ast_hash": "61eb167947138d98293088083793146b",
+    "semantic_hash": "61eb167947138d98293088083793146b"
+  },
+  "app/src/main/java/com/dark/tool_neuron/data/VerifyResult.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461514,
+    "ast_hash": "768658c729f80273f4366f05a8509198",
+    "semantic_hash": "768658c729f80273f4366f05a8509198"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/Chat.kt": {
+    "mtime": 1795983256.9731143,
+    "seen": 1795985141.3461537,
+    "ast_hash": "415eddfffadcc3ec9a176b120a33f469",
+    "semantic_hash": "415eddfffadcc3ec9a176b120a33f469"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/ChatDocument.kt": {
+    "mtime": 1795983256.9754136,
+    "seen": 1795985141.3461566,
+    "ast_hash": "af694b2288ab5e3f8b843dc7dda8b1dd",
+    "semantic_hash": "af694b2288ab5e3f8b843dc7dda8b1dd"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/Citation.kt": {
+    "mtime": 1795983256.9754136,
+    "seen": 1795985141.3461585,
+    "ast_hash": "e49f6b138bddc77998445aaa164d0d2b",
+    "semantic_hash": "e49f6b138bddc77998445aaa164d0d2b"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/DocExtension.kt": {
+    "mtime": 1795983256.9754136,
+    "seen": 1795985141.3461611,
+    "ast_hash": "179e6ead2c8ee00844c2d87365b5fd95",
+    "semantic_hash": "179e6ead2c8ee00844c2d87365b5fd95"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/DownloadHistoryEntry.kt": {
+    "mtime": 1795983256.9754136,
+    "seen": 1795985141.3461637,
+    "ast_hash": "d2e1005d532c94868d348e602966a640",
+    "semantic_hash": "d2e1005d532c94868d348e602966a640"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/DownloadProgress.kt": {
+    "mtime": 1795983256.9754136,
+    "seen": 1795985141.3461661,
+    "ast_hash": "0bc6ea634e4843c047213c47dbe75d9b",
+    "semantic_hash": "0bc6ea634e4843c047213c47dbe75d9b"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/HuggingFaceModel.kt": {
+    "mtime": 1795983256.9754136,
+    "seen": 1795985141.3461683,
+    "ast_hash": "d0f56a62d0d6b9bcfe4de7e88ba569f9",
+    "semantic_hash": "d0f56a62d0d6b9bcfe4de7e88ba569f9"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/ModelInfo.kt": {
+    "mtime": 1795983256.9754136,
+    "seen": 1795985141.3461707,
+    "ast_hash": "be1a651675c28ba376a46612b0e54dfd",
+    "semantic_hash": "be1a651675c28ba376a46612b0e54dfd"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/NavScreens.kt": {
+    "mtime": 1795983256.9754136,
+    "seen": 1795985141.3461726,
+    "ast_hash": "3e520e9b55a314ec02b42ea41fd78c08",
+    "semantic_hash": "3e520e9b55a314ec02b42ea41fd78c08"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/WebSearchEvent.kt": {
+    "mtime": 1795983256.9754136,
+    "seen": 1795985141.3461754,
+    "ast_hash": "d049dcb230f9a066e4646b147ec49c2b",
+    "semantic_hash": "d049dcb230f9a066e4646b147ec49c2b"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/WebSearchUiState.kt": {
+    "mtime": 1795983256.9754136,
+    "seen": 1795985141.346178,
+    "ast_hash": "7abef8da0f8f7aa9c50cb9da41301725",
+    "semantic_hash": "7abef8da0f8f7aa9c50cb9da41301725"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/enums/PathType.kt": {
+    "mtime": 1795983256.9754136,
+    "seen": 1795985141.3461812,
+    "ast_hash": "0ee9dedb7b0838ce94acfb62355da416",
+    "semantic_hash": "0ee9dedb7b0838ce94acfb62355da416"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/enums/ProviderType.kt": {
+    "mtime": 1795983256.976623,
+    "seen": 1795985141.3461835,
+    "ast_hash": "cb01483442a358149544bca699dcb7d9",
+    "semantic_hash": "cb01483442a358149544bca699dcb7d9"
+  },
+  "app/src/main/java/com/dark/tool_neuron/model/ui/ActionElements.kt": {
+    "mtime": 1795983256.976623,
+    "seen": 1795985141.3461862,
+    "ast_hash": "9579c1825715087762308da544423abc",
+    "semantic_hash": "9579c1825715087762308da544423abc"
+  },
+  "app/src/main/java/com/dark/tool_neuron/plugin/PluginModule.kt": {
+    "mtime": 1795983256.976623,
+    "seen": 1795985141.346194,
+    "ast_hash": "aa96956b27509f50406bb649ab9abb41",
+    "semantic_hash": "aa96956b27509f50406bb649ab9abb41"
+  },
+  "app/src/main/java/com/dark/tool_neuron/plugin/PluginPrefs.kt": {
+    "mtime": 1795983256.9770885,
+    "seen": 1795985141.3461964,
+    "ast_hash": "66b49861017fc7046845c922a64159d5",
+    "semantic_hash": "66b49861017fc7046845c922a64159d5"
+  },
+  "app/src/main/java/com/dark/tool_neuron/plugin/PluginRegistry.kt": {
+    "mtime": 1795983256.9770885,
+    "seen": 1795985141.3461988,
+    "ast_hash": "0c964f0f4722584815371c7d4e204f59",
+    "semantic_hash": "0c964f0f4722584815371c7d4e204f59"
+  },
+  "app/src/main/java/com/dark/tool_neuron/plugin/api/Plugin.kt": {
+    "mtime": 1795983256.9770885,
+    "seen": 1795985141.3462014,
+    "ast_hash": "a9a4a91d072bfecf8a4798753fd34c25",
+    "semantic_hash": "a9a4a91d072bfecf8a4798753fd34c25"
+  },
+  "app/src/main/java/com/dark/tool_neuron/plugin/api/ToolDef.kt": {
+    "mtime": 1795983256.9774377,
+    "seen": 1795985141.3462036,
+    "ast_hash": "7c2813d589fdde13d037b3552960dd8a",
+    "semantic_hash": "7c2813d589fdde13d037b3552960dd8a"
+  },
+  "app/src/main/java/com/dark/tool_neuron/plugin/web/WebPlugin.kt": {
+    "mtime": 1795983256.9774377,
+    "seen": 1795985141.3462062,
+    "ast_hash": "88d05f4d0ce43045f30bdacca44b046d",
+    "semantic_hash": "88d05f4d0ce43045f30bdacca44b046d"
+  },
+  "app/src/main/java/com/dark/tool_neuron/plugin/web/WebPluginSettings.kt": {
+    "mtime": 1795983256.9776828,
+    "seen": 1795985141.3462086,
+    "ast_hash": "182f713e9cc0a5fcb668b31ed75f3fd0",
+    "semantic_hash": "182f713e9cc0a5fcb668b31ed75f3fd0"
+  },
+  "app/src/main/java/com/dark/tool_neuron/plugin_host/PluginHostModule.kt": {
+    "mtime": 1795983256.9776828,
+    "seen": 1795985141.346211,
+    "ast_hash": "9b4cc5c5a6a2ceac6ef240240726b840",
+    "semantic_hash": "9b4cc5c5a6a2ceac6ef240240726b840"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/ChatRepository.kt": {
+    "mtime": 1795983256.9776828,
+    "seen": 1795985141.346213,
+    "ast_hash": "1fcd08f950f0df9c56f5bb947384b97b",
+    "semantic_hash": "1fcd08f950f0df9c56f5bb947384b97b"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/DocumentRepository.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462155,
+    "ast_hash": "6da0a909f85aa5a188fffdbba41e88ce",
+    "semantic_hash": "6da0a909f85aa5a188fffdbba41e88ce"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/DownloadCoordinator.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462179,
+    "ast_hash": "37cfd82e8acd0209006276b8aced6ac5",
+    "semantic_hash": "37cfd82e8acd0209006276b8aced6ac5"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/DownloadHistoryRepository.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462203,
+    "ast_hash": "c3b28c2dd3d6048bfc61ab3aa6262be7",
+    "semantic_hash": "c3b28c2dd3d6048bfc61ab3aa6262be7"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/HfApiError.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462229,
+    "ast_hash": "b32ce5578702d77ae002f3b4d89513be",
+    "semantic_hash": "b32ce5578702d77ae002f3b4d89513be"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/HfFilterTaxonomy.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462253,
+    "ast_hash": "3ac29aa824003fee33bacaa933ee5bb2",
+    "semantic_hash": "3ac29aa824003fee33bacaa933ee5bb2"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/HfFilters.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462272,
+    "ast_hash": "f3bceb9618d4adf10f4bdb638da55bda",
+    "semantic_hash": "f3bceb9618d4adf10f4bdb638da55bda"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/HuggingFaceApi.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.34623,
+    "ast_hash": "0c8b7bb7caffd185055498a204c22259",
+    "semantic_hash": "0c8b7bb7caffd185055498a204c22259"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/HuggingFaceExplorer.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462327,
+    "ast_hash": "5a3b0265bf45ef9e57af9fcf5996604a",
+    "semantic_hash": "5a3b0265bf45ef9e57af9fcf5996604a"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/ImageGenManager.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462348,
+    "ast_hash": "b55d28034e64caf943f3147a618d4ad0",
+    "semantic_hash": "b55d28034e64caf943f3147a618d4ad0"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/InstallProgressTracker.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.346237,
+    "ast_hash": "7759dfeee14a299e6bb43057fe43d008",
+    "semantic_hash": "7759dfeee14a299e6bb43057fe43d008"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/ModelCatalog.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462393,
+    "ast_hash": "c675e9d23b685ea21d2d988bf2f07995",
+    "semantic_hash": "c675e9d23b685ea21d2d988bf2f07995"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/ModelRepository.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462415,
+    "ast_hash": "f1321242560a88d83d16ddb13564cac0",
+    "semantic_hash": "f1321242560a88d83d16ddb13564cac0"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/PluginPrefsRepository.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462436,
+    "ast_hash": "2f8e3b68ddbe067ddffa217e951932cf",
+    "semantic_hash": "2f8e3b68ddbe067ddffa217e951932cf"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RagAugmentation.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.346246,
+    "ast_hash": "29fdcc6746bf3be8809e1ae96dd17ee2",
+    "semantic_hash": "29fdcc6746bf3be8809e1ae96dd17ee2"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RagChunker.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462481,
+    "ast_hash": "f6de5fb28ce2e1b0fd44dfc5eb6f859f",
+    "semantic_hash": "f6de5fb28ce2e1b0fd44dfc5eb6f859f"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RagCitationMatcher.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462505,
+    "ast_hash": "350cb22f70411db3f1747109232048d1",
+    "semantic_hash": "350cb22f70411db3f1747109232048d1"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RagDebugResult.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462524,
+    "ast_hash": "497e50207a21e202224ddcf93aab5efc",
+    "semantic_hash": "497e50207a21e202224ddcf93aab5efc"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RagDocSummarizer.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462548,
+    "ast_hash": "1d3e26c379e71099a510bc3bb8a59186",
+    "semantic_hash": "1d3e26c379e71099a510bc3bb8a59186"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RagKeywordIndex.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462572,
+    "ast_hash": "2054e180329136d5f98cd8d64d7c099c",
+    "semantic_hash": "2054e180329136d5f98cd8d64d7c099c"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RagManager.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462594,
+    "ast_hash": "d9d81a449b1ad94bd2c10308eb62d224",
+    "semantic_hash": "d9d81a449b1ad94bd2c10308eb62d224"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RagPreferences.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462617,
+    "ast_hash": "470bc3c65cfb1a97d5f73b9d93eef5b3",
+    "semantic_hash": "470bc3c65cfb1a97d5f73b9d93eef5b3"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RagQueryRewriter.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462646,
+    "ast_hash": "95da58cf5dec0e8e0592048845f20652",
+    "semantic_hash": "95da58cf5dec0e8e0592048845f20652"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RagRaptor.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.346267,
+    "ast_hash": "f8048e25514b7a66c0d410b55291c6cd",
+    "semantic_hash": "f8048e25514b7a66c0d410b55291c6cd"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RagReranker.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.346269,
+    "ast_hash": "970968527842538725de1eb6c2fe8f95",
+    "semantic_hash": "970968527842538725de1eb6c2fe8f95"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RepositoryDataStore.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462713,
+    "ast_hash": "f7f42f88db2c8c0ae884f8b8256a53eb",
+    "semantic_hash": "f7f42f88db2c8c0ae884f8b8256a53eb"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/RepositoryValidator.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462734,
+    "ast_hash": "63b01ca26fe4b173f42a1f169d9fc3bd",
+    "semantic_hash": "63b01ca26fe4b173f42a1f169d9fc3bd"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/SourceFileVault.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462758,
+    "ast_hash": "cd91535059d426be921f44fbf19da602",
+    "semantic_hash": "cd91535059d426be921f44fbf19da602"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/StorageInspector.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462787,
+    "ast_hash": "47b81567def245d9110bedac910f9427",
+    "semantic_hash": "47b81567def245d9110bedac910f9427"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/VlmVisionCacheRepository.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.346281,
+    "ast_hash": "9bd57786a34c10ca75655d747a9113b7",
+    "semantic_hash": "9bd57786a34c10ca75655d747a9113b7"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/hf/HfClient.kt": {
+    "mtime": 1795983256.978356,
+    "seen": 1795985141.3462832,
+    "ast_hash": "7f963a1c4a1863f815772b4a21a175c0",
+    "semantic_hash": "7f963a1c4a1863f815772b4a21a175c0"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/hf/HfJsonParse.kt": {
+    "mtime": 1795983256.9826174,
+    "seen": 1795985141.3462856,
+    "ast_hash": "05d7d816a03c78d790e58d5678cc60e4",
+    "semantic_hash": "05d7d816a03c78d790e58d5678cc60e4"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/hf/HfModels.kt": {
+    "mtime": 1795983256.9826174,
+    "seen": 1795985141.3462877,
+    "ast_hash": "f2a0d0b2eac30ee84fa946ff759860d1",
+    "semantic_hash": "f2a0d0b2eac30ee84fa946ff759860d1"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/web_search/WebSearchPrompts.kt": {
+    "mtime": 1795983256.9826174,
+    "seen": 1795985141.3462899,
+    "ast_hash": "ed2d24f7c1180e165cb095090211a79e",
+    "semantic_hash": "ed2d24f7c1180e165cb095090211a79e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/repo/web_search/WebSearcher.kt": {
+    "mtime": 1795983256.9835954,
+    "seen": 1795985141.3462923,
+    "ast_hash": "7df3e6b26b5ea16dcc8dac03e772f215",
+    "semantic_hash": "7df3e6b26b5ea16dcc8dac03e772f215"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/inference/CrashInfo.kt": {
+    "mtime": 1795983256.9837558,
+    "seen": 1795985141.3462958,
+    "ast_hash": "52e68f417f3fa18e8cb8c6ee6a8f643b",
+    "semantic_hash": "52e68f417f3fa18e8cb8c6ee6a8f643b"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/inference/HxsTnSink.kt": {
+    "mtime": 1795983256.9840207,
+    "seen": 1795985141.3462985,
+    "ast_hash": "84ead7fe6c1d4d42ec3a7446af81ed25",
+    "semantic_hash": "84ead7fe6c1d4d42ec3a7446af81ed25"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/inference/InferenceClient.kt": {
+    "mtime": 1795983256.9840207,
+    "seen": 1795985141.3463006,
+    "ast_hash": "40c54d0a1c96f5930b47a2d4f127ea63",
+    "semantic_hash": "40c54d0a1c96f5930b47a2d4f127ea63"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/inference/InferenceService.kt": {
+    "mtime": 1795983256.9840207,
+    "seen": 1795985141.346303,
+    "ast_hash": "3201cad263148ce0d77616b12ebeeb06",
+    "semantic_hash": "3201cad263148ce0d77616b12ebeeb06"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/inference/InferenceStopReceiver.kt": {
+    "mtime": 1795983256.9840207,
+    "seen": 1795985141.3463054,
+    "ast_hash": "dae48211a360722f7da2c5f21b2779b3",
+    "semantic_hash": "dae48211a360722f7da2c5f21b2779b3"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/inference/ModelMemoryCheck.kt": {
+    "mtime": 1795983256.9840207,
+    "seen": 1795985141.3463078,
+    "ast_hash": "f12a9e1bbaceea96b5112b78abe05937",
+    "semantic_hash": "f12a9e1bbaceea96b5112b78abe05937"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/island/IslandAccessibilityService.kt": {
+    "mtime": 1795983256.9840207,
+    "seen": 1795985141.3463101,
+    "ast_hash": "0ab7bc5120bf630966b2ff282bf2e653",
+    "semantic_hash": "0ab7bc5120bf630966b2ff282bf2e653"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/island/IslandComposeView.kt": {
+    "mtime": 1795983256.9859147,
+    "seen": 1795985141.3463123,
+    "ast_hash": "b6511ea954bcb6b64551a18d012de171",
+    "semantic_hash": "b6511ea954bcb6b64551a18d012de171"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/island/IslandGeometry.kt": {
+    "mtime": 1795983256.9859147,
+    "seen": 1795985141.3463147,
+    "ast_hash": "23fd2cb34596c810c1e64296547857df",
+    "semantic_hash": "23fd2cb34596c810c1e64296547857df"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/island/IslandOverlayRoot.kt": {
+    "mtime": 1795983256.9859147,
+    "seen": 1795985141.3463173,
+    "ast_hash": "4b38d2705e6aba6790c9454a7bdbcad6",
+    "semantic_hash": "4b38d2705e6aba6790c9454a7bdbcad6"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/island/IslandOverlayService.kt": {
+    "mtime": 1795983256.9859147,
+    "seen": 1795985141.34632,
+    "ast_hash": "828e43750a47ed59e12515f76c2eab12",
+    "semantic_hash": "828e43750a47ed59e12515f76c2eab12"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/island/IslandPosition.kt": {
+    "mtime": 1795983256.9859147,
+    "seen": 1795985141.346322,
+    "ast_hash": "7e7d61b00312e6a83815e9f2c3372b10",
+    "semantic_hash": "7e7d61b00312e6a83815e9f2c3372b10"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/island/IslandPositionStore.kt": {
+    "mtime": 1795983256.9859147,
+    "seen": 1795985141.3463244,
+    "ast_hash": "076b12c4b1012b73bfd2ee45ef6c40a1",
+    "semantic_hash": "076b12c4b1012b73bfd2ee45ef6c40a1"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/island/IslandShapes.kt": {
+    "mtime": 1795983256.9859147,
+    "seen": 1795985141.3463266,
+    "ast_hash": "51e779d0538646b14e61846a3ecaf7ee",
+    "semantic_hash": "51e779d0538646b14e61846a3ecaf7ee"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/island/OverlayLifecycleOwner.kt": {
+    "mtime": 1795983256.9859147,
+    "seen": 1795985141.3463287,
+    "ast_hash": "1e5388baa7e0d3a66f97021461332d82",
+    "semantic_hash": "1e5388baa7e0d3a66f97021461332d82"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/BindResolver.kt": {
+    "mtime": 1795983256.9859147,
+    "seen": 1795985141.3463311,
+    "ast_hash": "cbded01257ff21d9741dffd7c20cb7f4",
+    "semantic_hash": "cbded01257ff21d9741dffd7c20cb7f4"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/RemoteServerService.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.3463335,
+    "ast_hash": "1b331c23b71221b6cac8749cf3e458b2",
+    "semantic_hash": "1b331c23b71221b6cac8749cf3e458b2"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerCatalog.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.3463356,
+    "ast_hash": "ce160ae0cef5bbaa7cdb2a1de5b9c9e6",
+    "semantic_hash": "ce160ae0cef5bbaa7cdb2a1de5b9c9e6"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerController.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.3463378,
+    "ast_hash": "5c236e2d89f7e9fc6d120fbab4004c52",
+    "semantic_hash": "5c236e2d89f7e9fc6d120fbab4004c52"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerEmbeddingEngine.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.3463404,
+    "ast_hash": "c0c5e204c17113a719d4ecb527a23f56",
+    "semantic_hash": "c0c5e204c17113a719d4ecb527a23f56"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerEngine.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.3463426,
+    "ast_hash": "e43ffa206c253f1220545c3e87688579",
+    "semantic_hash": "e43ffa206c253f1220545c3e87688579"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerEngineRegistry.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.3463454,
+    "ast_hash": "a5bae1f1ea203d07e39dfdd47527420f",
+    "semantic_hash": "a5bae1f1ea203d07e39dfdd47527420f"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerImageEngine.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.3463476,
+    "ast_hash": "a3e93c2a2d61c5ac7414948174c8bcf4",
+    "semantic_hash": "a3e93c2a2d61c5ac7414948174c8bcf4"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerInferenceBridge.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.3463497,
+    "ast_hash": "b0e845e2e5f4353e0628c2d0dec7f720",
+    "semantic_hash": "b0e845e2e5f4353e0628c2d0dec7f720"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerSttEngine.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.346352,
+    "ast_hash": "816d87d62fbf25ff102def66e17e3ba6",
+    "semantic_hash": "816d87d62fbf25ff102def66e17e3ba6"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerTtsEngine.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.3463542,
+    "ast_hash": "ec66262c60ebfba92afabf8662d89305",
+    "semantic_hash": "ec66262c60ebfba92afabf8662d89305"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerTypes.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.3463566,
+    "ast_hash": "9f885b03410afa4699d5298f18ee568b",
+    "semantic_hash": "9f885b03410afa4699d5298f18ee568b"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerVlmEngine.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.346359,
+    "ast_hash": "b90be228c367e5705fe5663d2e8c8bcf",
+    "semantic_hash": "b90be228c367e5705fe5663d2e8c8bcf"
+  },
+  "app/src/main/java/com/dark/tool_neuron/service/server/ServerWavCodec.kt": {
+    "mtime": 1795983256.9872584,
+    "seen": 1795985141.3463614,
+    "ast_hash": "b901e185edde3164604ceb1767e700a7",
+    "semantic_hash": "b901e185edde3164604ceb1767e700a7"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/ActionButtons.kt": {
+    "mtime": 1795983256.9889596,
+    "seen": 1795985141.3463635,
+    "ast_hash": "2176549f76b3e57de7a0cb05e254c5ec",
+    "semantic_hash": "2176549f76b3e57de7a0cb05e254c5ec"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/AttachmentPickerDialog.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3463657,
+    "ast_hash": "2d7649df94c6de1c4128ab22831d263e",
+    "semantic_hash": "2d7649df94c6de1c4128ab22831d263e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/CompactProgressBar.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464043,
+    "ast_hash": "034cf13070a4f201c25ecf70ad9ca1e4",
+    "semantic_hash": "034cf13070a4f201c25ecf70ad9ca1e4"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/ContextStatsDialog.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464093,
+    "ast_hash": "113f7370e3170bd39dd32df4d0200658",
+    "semantic_hash": "113f7370e3170bd39dd32df4d0200658"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/CuteSwitch.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464117,
+    "ast_hash": "cec862e33c77e34443d71022e30c2c69",
+    "semantic_hash": "cec862e33c77e34443d71022e30c2c69"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/ExpandCollapseIcon.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464143,
+    "ast_hash": "b1329f520c8cf6da449f6439420ffcee",
+    "semantic_hash": "b1329f520c8cf6da449f6439420ffcee"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/ModeToggleSwitch.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464167,
+    "ast_hash": "138b340fee8e3a507f1eaaf0c5b22f5f",
+    "semantic_hash": "138b340fee8e3a507f1eaaf0c5b22f5f"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/ModelSelectionComposable.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464189,
+    "ast_hash": "49c93dac1dbc15d480a3cf255c0b06e9",
+    "semantic_hash": "49c93dac1dbc15d480a3cf255c0b06e9"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/PasswordTextField.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.346421,
+    "ast_hash": "29914ee8ec17da988dc325089bfe6953",
+    "semantic_hash": "29914ee8ec17da988dc325089bfe6953"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/PinPad.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464234,
+    "ast_hash": "f7b726f6d346e060269aa3caa13c9d4e",
+    "semantic_hash": "f7b726f6d346e060269aa3caa13c9d4e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/PrevChatsPickerDialog.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464258,
+    "ast_hash": "81d94bcfb95de1a28b6fce000316217e",
+    "semantic_hash": "81d94bcfb95de1a28b6fce000316217e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/RootWarningDialog.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464282,
+    "ast_hash": "02aad296a2c481fa3efc87ad07cdf513",
+    "semantic_hash": "02aad296a2c481fa3efc87ad07cdf513"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/SecureScreen.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464308,
+    "ast_hash": "745a29b08697003bf65cf0f40e6f3795",
+    "semantic_hash": "745a29b08697003bf65cf0f40e6f3795"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/StandardComponents.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.346433,
+    "ast_hash": "37d30ba386c6436941e1c1333793daaa",
+    "semantic_hash": "37d30ba386c6436941e1c1333793daaa"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/TnProgressBar.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464358,
+    "ast_hash": "28e7203156f0310a05da2af62be16523",
+    "semantic_hash": "28e7203156f0310a05da2af62be16523"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/TnTextField.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464382,
+    "ast_hash": "afcf7ccc79e3991f04af3dceb82fa468",
+    "semantic_hash": "afcf7ccc79e3991f04af3dceb82fa468"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/ToolDetailDialog.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464406,
+    "ast_hash": "6e51349f051fa62c20d069b63e132f5d",
+    "semantic_hash": "6e51349f051fa62c20d069b63e132f5d"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/action_window/ActionWindow.kt": {
+    "mtime": 1795983256.9892087,
+    "seen": 1795985141.3464427,
+    "ast_hash": "86c4c5e4603e2a481077a8f70315c93e",
+    "semantic_hash": "86c4c5e4603e2a481077a8f70315c93e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/action_window/Attachments.kt": {
+    "mtime": 1795983256.9917881,
+    "seen": 1795985141.3464453,
+    "ast_hash": "27b862655547942fe1ad8b8977f5daea",
+    "semantic_hash": "27b862655547942fe1ad8b8977f5daea"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/markdown/MarkdownText.kt": {
+    "mtime": 1795983256.9917881,
+    "seen": 1795985141.3464477,
+    "ast_hash": "c99c887e2f96579a487e1a6f8b304e6f",
+    "semantic_hash": "c99c887e2f96579a487e1a6f8b304e6f"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/markdown/MathRenderer.kt": {
+    "mtime": 1795983256.992895,
+    "seen": 1795985141.3464499,
+    "ast_hash": "92aa3fd6f4bbfea2dff156238be12aea",
+    "semantic_hash": "92aa3fd6f4bbfea2dff156238be12aea"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/markdown/SyntaxHighlight.kt": {
+    "mtime": 1795983256.992895,
+    "seen": 1795985141.346452,
+    "ast_hash": "06ee4456fc385f39eaac311212c0fadc",
+    "semantic_hash": "06ee4456fc385f39eaac311212c0fadc"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/markdown/ThinkingBlock.kt": {
+    "mtime": 1795983256.992895,
+    "seen": 1795985141.3464546,
+    "ast_hash": "27cb59e48e71956e7362129330a6037f",
+    "semantic_hash": "27cb59e48e71956e7362129330a6037f"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/components/model_list/InstalledModelList.kt": {
+    "mtime": 1795983256.992895,
+    "seen": 1795985141.3464568,
+    "ast_hash": "1fb28478b8e128e0e5583fdf02a60014",
+    "semantic_hash": "1fb28478b8e128e0e5583fdf02a60014"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/icons/TnIcons.kt": {
+    "mtime": 1795983256.992895,
+    "seen": 1795985141.346459,
+    "ast_hash": "ee36ca780306355e3aac3bf0c443aa96",
+    "semantic_hash": "ee36ca780306355e3aac3bf0c443aa96"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/navigation/TNavigation.kt": {
+    "mtime": 1795983256.992895,
+    "seen": 1795985141.3464615,
+    "ast_hash": "df50a2395e622a7c78e75a8d4feedf4c",
+    "semantic_hash": "df50a2395e622a7c78e75a8d4feedf4c"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/crash_report/CrashReportActivity.kt": {
+    "mtime": 1795983256.9945924,
+    "seen": 1795985141.3464637,
+    "ast_hash": "a82748b0a70830a1f69ca6303a85fcc3",
+    "semantic_hash": "a82748b0a70830a1f69ca6303a85fcc3"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/credits/CreditsScreen.kt": {
+    "mtime": 1795983256.9945924,
+    "seen": 1795985141.346466,
+    "ast_hash": "aaaa9d46cc34e4c3f9712232a72174ae",
+    "semantic_hash": "aaaa9d46cc34e4c3f9712232a72174ae"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/dev_notes/DevNotesBottomBar.kt": {
+    "mtime": 1795983256.9945924,
+    "seen": 1795985141.3464684,
+    "ast_hash": "9e5300009d66db938a3bb59b0aaa09d9",
+    "semantic_hash": "9e5300009d66db938a3bb59b0aaa09d9"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/dev_notes/DevNotesScreenBody.kt": {
+    "mtime": 1795983256.9953191,
+    "seen": 1795985141.3464704,
+    "ast_hash": "d086049a36864b30811dc13cbd309d27",
+    "semantic_hash": "d086049a36864b30811dc13cbd309d27"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/dev_notes/DevNotesTopBar.kt": {
+    "mtime": 1795983256.9953191,
+    "seen": 1795985141.3464727,
+    "ast_hash": "4e6994220990e49480a05a933856944a",
+    "semantic_hash": "4e6994220990e49480a05a933856944a"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/downloads/DownloadsScreen.kt": {
+    "mtime": 1795983256.9953191,
+    "seen": 1795985141.3464751,
+    "ast_hash": "7acc29dffdd213c075e91f804ffaceeb",
+    "semantic_hash": "7acc29dffdd213c075e91f804ffaceeb"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/downloads/DownloadsTopBar.kt": {
+    "mtime": 1795983256.9960384,
+    "seen": 1795985141.3464775,
+    "ast_hash": "db1471a08a55eabb1327e89dff689e9b",
+    "semantic_hash": "db1471a08a55eabb1327e89dff689e9b"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/experiment/IslandPrototypeScreen.kt": {
+    "mtime": 1795983256.9960384,
+    "seen": 1795985141.3464797,
+    "ast_hash": "f14a6d9311cec8c21c3a3e632c29a452",
+    "semantic_hash": "f14a6d9311cec8c21c3a3e632c29a452"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/experiment/MotionExperimentScreen.kt": {
+    "mtime": 1795983256.9964054,
+    "seen": 1795985141.3464816,
+    "ast_hash": "d710ff653d949894860729b08b581bc2",
+    "semantic_hash": "d710ff653d949894860729b08b581bc2"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/AppGuideScreen.kt": {
+    "mtime": 1795983256.9964054,
+    "seen": 1795985141.3464842,
+    "ast_hash": "70c21e76ca26543428529f8fb2be8cb3",
+    "semantic_hash": "70c21e76ca26543428529f8fb2be8cb3"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuideChatScreen.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.3464863,
+    "ast_hash": "a04edf3f47a62096f0637880b4ee354e",
+    "semantic_hash": "a04edf3f47a62096f0637880b4ee354e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuideDetailLayout.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.3464882,
+    "ast_hash": "e0fb1ddd8159617af2560eecc13f9708",
+    "semantic_hash": "e0fb1ddd8159617af2560eecc13f9708"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuideImagesScreen.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.3464906,
+    "ast_hash": "45a113cf3063af4ee3a7bc8e7d71f3fc",
+    "semantic_hash": "45a113cf3063af4ee3a7bc8e7d71f3fc"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuideModelsScreen.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.3464928,
+    "ast_hash": "18b1070839db28977350616c9d913548",
+    "semantic_hash": "18b1070839db28977350616c9d913548"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuidePluginsScreen.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.346495,
+    "ast_hash": "854e76a45361875bea15d1937e7f7ac6",
+    "semantic_hash": "854e76a45361875bea15d1937e7f7ac6"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuideRagScreen.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.346497,
+    "ast_hash": "ada780653557216cc54995541dabbacc",
+    "semantic_hash": "ada780653557216cc54995541dabbacc"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuideSecurityScreen.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.3464994,
+    "ast_hash": "bd6473136bf80dcbf12783859d510e1b",
+    "semantic_hash": "bd6473136bf80dcbf12783859d510e1b"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuideServerScreen.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.3465018,
+    "ast_hash": "82ba9c3a737270cf5eeb2cdca6797431",
+    "semantic_hash": "82ba9c3a737270cf5eeb2cdca6797431"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuideThemesScreen.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.346504,
+    "ast_hash": "621b68d82c7690bcd5e0fd03b8a2227a",
+    "semantic_hash": "621b68d82c7690bcd5e0fd03b8a2227a"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuideTopBar.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.3465059,
+    "ast_hash": "f4e8d5d496db2b848230693ec1f9fcb6",
+    "semantic_hash": "f4e8d5d496db2b848230693ec1f9fcb6"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuideVlmScreen.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.3465083,
+    "ast_hash": "2ca011e20aee329521bec7538aeb6dc2",
+    "semantic_hash": "2ca011e20aee329521bec7538aeb6dc2"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/guide/GuideVoiceScreen.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.3465104,
+    "ast_hash": "253f0ae15644f0fd33e44a619429af52",
+    "semantic_hash": "253f0ae15644f0fd33e44a619429af52"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/hf_explorer/HfExplorerScreen.kt": {
+    "mtime": 1795983256.9970796,
+    "seen": 1795985141.3465126,
+    "ast_hash": "4ec27a244fdbf9d23f076c7368750754",
+    "semantic_hash": "4ec27a244fdbf9d23f076c7368750754"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/hf_explorer/HfRepoDetailScreen.kt": {
+    "mtime": 1795983256.999817,
+    "seen": 1795985141.3465147,
+    "ast_hash": "57671065e388c2aef78af241c820a86a",
+    "semantic_hash": "57671065e388c2aef78af241c820a86a"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/ChatDrawer.kt": {
+    "mtime": 1795983256.999817,
+    "seen": 1795985141.3465168,
+    "ast_hash": "d63add48f470d4a28ecce6fa13346ead",
+    "semantic_hash": "d63add48f470d4a28ecce6fa13346ead"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/ChatMessageList.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465188,
+    "ast_hash": "f6745a3e55e661c484739dad99c28fc7",
+    "semantic_hash": "f6745a3e55e661c484739dad99c28fc7"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/CitationStrip.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465211,
+    "ast_hash": "c8a59054e0c3f83041b3094e84c0afd4",
+    "semantic_hash": "c8a59054e0c3f83041b3094e84c0afd4"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/GenerationStatusCard.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.346523,
+    "ast_hash": "d2de6c72fb8abb43640b12138d01c2a4",
+    "semantic_hash": "d2de6c72fb8abb43640b12138d01c2a4"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/HomeScreenBody.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465261,
+    "ast_hash": "be90291b9d967c46c116f8609219f126",
+    "semantic_hash": "be90291b9d967c46c116f8609219f126"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/HomeScreenBottomBar.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465285,
+    "ast_hash": "9ea53617a7ccc05c791429a16496f796",
+    "semantic_hash": "9ea53617a7ccc05c791429a16496f796"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/HomeScreenTopbar.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465333,
+    "ast_hash": "79e411b6cd34bb9b328a1d13e5530bb1",
+    "semantic_hash": "79e411b6cd34bb9b328a1d13e5530bb1"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/InferenceCrashDialog.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.346536,
+    "ast_hash": "088773dadee5d0f3f067bfbfc19e3409",
+    "semantic_hash": "088773dadee5d0f3f067bfbfc19e3409"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/LoadModelWindow.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465383,
+    "ast_hash": "7883246b5237e9902857b6179d026ee6",
+    "semantic_hash": "7883246b5237e9902857b6179d026ee6"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/MessageActions.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465405,
+    "ast_hash": "c60283721217d94ae201bf12c3463367",
+    "semantic_hash": "c60283721217d94ae201bf12c3463367"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/MessageBubble.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465426,
+    "ast_hash": "231a5e902b891736ec3f015c27712973",
+    "semantic_hash": "231a5e902b891736ec3f015c27712973"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/MessageFooter.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465452,
+    "ast_hash": "2eccddbca5c626db91c997514d61a7ec",
+    "semantic_hash": "2eccddbca5c626db91c997514d61a7ec"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/RecordingEqualizer.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465474,
+    "ast_hash": "86c6ffa3c1d253774052304ac03a0219",
+    "semantic_hash": "86c6ffa3c1d253774052304ac03a0219"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/ToolResultBubble.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465497,
+    "ast_hash": "15a71edd6b83597b90a75ab4e5e3d85e",
+    "semantic_hash": "15a71edd6b83597b90a75ab4e5e3d85e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/ToolsPickerWindow.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465521,
+    "ast_hash": "07301e7659ffa29233879646a71fe887",
+    "semantic_hash": "07301e7659ffa29233879646a71fe887"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/home_screen/TypingIndicator.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.346554,
+    "ast_hash": "f79000df846b98d7378215add67df505",
+    "semantic_hash": "f79000df846b98d7378215add67df505"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/image_task/ImageTaskScreen.kt": {
+    "mtime": 1795983257.000262,
+    "seen": 1795985141.3465564,
+    "ast_hash": "90a5c0322aed207f82a15ea0a7077a52",
+    "semantic_hash": "90a5c0322aed207f82a15ea0a7077a52"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/image_task/ImageTaskTopBar.kt": {
+    "mtime": 1795983257.0026388,
+    "seen": 1795985141.3465588,
+    "ast_hash": "414d2cd09b923cf9f4d596a48d4af29c",
+    "semantic_hash": "414d2cd09b923cf9f4d596a48d4af29c"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/image_task/ImageViewerCard.kt": {
+    "mtime": 1795983257.0026388,
+    "seen": 1795985141.346561,
+    "ast_hash": "c5585abda9f4260f77bad17e846dac65",
+    "semantic_hash": "c5585abda9f4260f77bad17e846dac65"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/image_task/MaskPainterDialog.kt": {
+    "mtime": 1795983257.0026388,
+    "seen": 1795985141.3465633,
+    "ast_hash": "c9616f6bf34428370fc91a7b9710237e",
+    "semantic_hash": "c9616f6bf34428370fc91a7b9710237e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/intro_screen/IntroScreen.kt": {
+    "mtime": 1795983257.0026388,
+    "seen": 1795985141.3465657,
+    "ast_hash": "9bc3e0a40a885eb69809236d37b57794",
+    "semantic_hash": "9bc3e0a40a885eb69809236d37b57794"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/model_config/ModelConfigScreen.kt": {
+    "mtime": 1795983257.0026388,
+    "seen": 1795985141.346568,
+    "ast_hash": "41bc07c9223d7411f7e512670c1ed4fe",
+    "semantic_hash": "41bc07c9223d7411f7e512670c1ed4fe"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/model_manager/ModelManagerScreen.kt": {
+    "mtime": 1795983257.0026388,
+    "seen": 1795985141.3465705,
+    "ast_hash": "46a635027e28a1f04c5fdbba7d9ad842",
+    "semantic_hash": "46a635027e28a1f04c5fdbba7d9ad842"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/model_store/BrowseModelsTab.kt": {
+    "mtime": 1795983257.0026388,
+    "seen": 1795985141.3465726,
+    "ast_hash": "238a709f57593183815a9d3579ca551e",
+    "semantic_hash": "238a709f57593183815a9d3579ca551e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/model_store/InstalledModelCard.kt": {
+    "mtime": 1795983257.004431,
+    "seen": 1795985141.3465748,
+    "ast_hash": "e2905c25c8201d4fc03f041471e1320d",
+    "semantic_hash": "e2905c25c8201d4fc03f041471e1320d"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/model_store/ModelCard.kt": {
+    "mtime": 1795983257.004431,
+    "seen": 1795985141.3465772,
+    "ast_hash": "2044583a71486fc6711383c32b590c5c",
+    "semantic_hash": "2044583a71486fc6711383c32b590c5c"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/model_store/ModelFilters.kt": {
+    "mtime": 1795983257.004431,
+    "seen": 1795985141.3465796,
+    "ast_hash": "2568e14f1d7f6117b1b0ad3ee130a682",
+    "semantic_hash": "2568e14f1d7f6117b1b0ad3ee130a682"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/model_store/ModelImportTypePicker.kt": {
+    "mtime": 1795983257.004431,
+    "seen": 1795985141.3465817,
+    "ast_hash": "bfce0ab48e392b502e0d13883864a4b5",
+    "semantic_hash": "bfce0ab48e392b502e0d13883864a4b5"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/model_store/ModelStoreScreen.kt": {
+    "mtime": 1795983257.004431,
+    "seen": 1795985141.3465843,
+    "ast_hash": "1a1375c34f2ee1530d7b0ab609f0e4d3",
+    "semantic_hash": "1a1375c34f2ee1530d7b0ab609f0e4d3"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/model_store/RepositorySettings.kt": {
+    "mtime": 1795983257.004431,
+    "seen": 1795985141.346587,
+    "ast_hash": "d8dde02f6183220050d3c7949c50558c",
+    "semantic_hash": "d8dde02f6183220050d3c7949c50558c"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/password_screen/PasswordScreen.kt": {
+    "mtime": 1795983257.004431,
+    "seen": 1795985141.346589,
+    "ast_hash": "f02679c2ad3ce2908c7b36ebb959392e",
+    "semantic_hash": "f02679c2ad3ce2908c7b36ebb959392e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/password_screen/PasswordScreenBottomBar.kt": {
+    "mtime": 1795983257.0067964,
+    "seen": 1795985141.3465915,
+    "ast_hash": "580e21f6eb276a25ebef55f289fcc0ad",
+    "semantic_hash": "580e21f6eb276a25ebef55f289fcc0ad"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/password_screen/PasswordScreenTopBar.kt": {
+    "mtime": 1795983257.0067964,
+    "seen": 1795985141.3465939,
+    "ast_hash": "dcdae33acd6a17d7dfe85b4f6c9cd51c",
+    "semantic_hash": "dcdae33acd6a17d7dfe85b4f6c9cd51c"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/plugin_hub/PluginHubScreen.kt": {
+    "mtime": 1795983257.0067964,
+    "seen": 1795985141.346596,
+    "ast_hash": "68c8b3ebdbcb299f0429f146dbdff76e",
+    "semantic_hash": "68c8b3ebdbcb299f0429f146dbdff76e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/plugin_install/PluginInstallScreen.kt": {
+    "mtime": 1795983257.0067964,
+    "seen": 1795985141.346617,
+    "ast_hash": "c6f29b327ed178f52b7b626f615fe86d",
+    "semantic_hash": "c6f29b327ed178f52b7b626f615fe86d"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/plugin_install/PluginInstallTopBar.kt": {
+    "mtime": 1795983257.0078294,
+    "seen": 1795985141.3466196,
+    "ast_hash": "f9f541101e1cd567e889e1f358b93f61",
+    "semantic_hash": "f9f541101e1cd567e889e1f358b93f61"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/rag_debug/RagDebugScreen.kt": {
+    "mtime": 1795983257.0078294,
+    "seen": 1795985141.3466222,
+    "ast_hash": "40a77d5148bbf2d735d0ae4090f6e3a1",
+    "semantic_hash": "40a77d5148bbf2d735d0ae4090f6e3a1"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/server/ServerScreen.kt": {
+    "mtime": 1795983257.0078294,
+    "seen": 1795985141.3466246,
+    "ast_hash": "c336da82694f834be3a36725ab98e783",
+    "semantic_hash": "c336da82694f834be3a36725ab98e783"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/server/ServerTopBar.kt": {
+    "mtime": 1795983257.0084307,
+    "seen": 1795985141.346627,
+    "ast_hash": "f9014a3db1c751be792e090ada9e529d",
+    "semantic_hash": "f9014a3db1c751be792e090ada9e529d"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/settings/SettingsScreen.kt": {
+    "mtime": 1795983257.0084307,
+    "seen": 1795985141.3466294,
+    "ast_hash": "fa7c77dd7b396eddc98e14adb13d87b9",
+    "semantic_hash": "fa7c77dd7b396eddc98e14adb13d87b9"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/settings/SettingsSectionScreen.kt": {
+    "mtime": 1795983257.0088303,
+    "seen": 1795985141.3466318,
+    "ast_hash": "795fd9f3f16f5a8efada4984d455d7f5",
+    "semantic_hash": "795fd9f3f16f5a8efada4984d455d7f5"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/settings/SettingsThemingScreen.kt": {
+    "mtime": 1795983257.0088303,
+    "seen": 1795985141.3466341,
+    "ast_hash": "09c46e3ea00a4f2a1a6215ccbcd4f931",
+    "semantic_hash": "09c46e3ea00a4f2a1a6215ccbcd4f931"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/settings/SettingsTopBar.kt": {
+    "mtime": 1795983257.0088303,
+    "seen": 1795985141.3466365,
+    "ast_hash": "e34e33647f879fcf32709541a7051bca",
+    "semantic_hash": "e34e33647f879fcf32709541a7051bca"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/settings/components/SettingsDialogs.kt": {
+    "mtime": 1795983257.0088303,
+    "seen": 1795985141.346639,
+    "ast_hash": "0b370a4f2b75e3e6abea1963d08e1288",
+    "semantic_hash": "0b370a4f2b75e3e6abea1963d08e1288"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/settings/components/SettingsRow.kt": {
+    "mtime": 1795983257.0095563,
+    "seen": 1795985141.346641,
+    "ast_hash": "67eca126536c440a65dfa5f090d030e3",
+    "semantic_hash": "67eca126536c440a65dfa5f090d030e3"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/settings/model/SettingsModel.kt": {
+    "mtime": 1795983257.0095563,
+    "seen": 1795985141.3466437,
+    "ast_hash": "8b515a95c4f313d3a1de9dfc79238580",
+    "semantic_hash": "8b515a95c4f313d3a1de9dfc79238580"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/settings/model/SettingsState.kt": {
+    "mtime": 1795983257.0099857,
+    "seen": 1795985141.3466458,
+    "ast_hash": "77673ba5b381a0f6c7cde0f9eb40d42a",
+    "semantic_hash": "77673ba5b381a0f6c7cde0f9eb40d42a"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/setup_screen/ModelSetupScreen.kt": {
+    "mtime": 1795983257.0099857,
+    "seen": 1795985141.346648,
+    "ast_hash": "385c54cb81f2a1778c3e5dba06fd36d2",
+    "semantic_hash": "385c54cb81f2a1778c3e5dba06fd36d2"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/setup_screen/SetupPasswordScreen.kt": {
+    "mtime": 1795983257.0103889,
+    "seen": 1795985141.3466506,
+    "ast_hash": "091dc733987fd743d91b48bb5b68302d",
+    "semantic_hash": "091dc733987fd743d91b48bb5b68302d"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/setup_screen/SetupRagBottomBar.kt": {
+    "mtime": 1795983257.0103889,
+    "seen": 1795985141.346653,
+    "ast_hash": "3edd570d44f5a4c0f8c024639d6a7d6e",
+    "semantic_hash": "3edd570d44f5a4c0f8c024639d6a7d6e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/setup_screen/SetupRagScreen.kt": {
+    "mtime": 1795983257.0103889,
+    "seen": 1795985141.3466554,
+    "ast_hash": "d6eef21947b00020fd35b70bb0286e6e",
+    "semantic_hash": "d6eef21947b00020fd35b70bb0286e6e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/setup_screen/SetupScreen.kt": {
+    "mtime": 1795983257.0103889,
+    "seen": 1795985141.3466578,
+    "ast_hash": "411046c9fe5d80d4ec63555cf56be879",
+    "semantic_hash": "411046c9fe5d80d4ec63555cf56be879"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/setup_screen/SetupScreenBottomBar.kt": {
+    "mtime": 1795983257.0103889,
+    "seen": 1795985141.34666,
+    "ast_hash": "84d03648423af4ee26cfa1840eef9ce8",
+    "semantic_hash": "84d03648423af4ee26cfa1840eef9ce8"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/setup_screen/SetupScreenTopBar.kt": {
+    "mtime": 1795983257.0103889,
+    "seen": 1795985141.3466623,
+    "ast_hash": "db648b0c86bc8f85d86ff1ca58dd9e57",
+    "semantic_hash": "db648b0c86bc8f85d86ff1ca58dd9e57"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/setup_screen/SetupThemeBottomBar.kt": {
+    "mtime": 1795983257.0103889,
+    "seen": 1795985141.3466647,
+    "ast_hash": "e1ce16e7a7036384951f89d3b6e56c5f",
+    "semantic_hash": "e1ce16e7a7036384951f89d3b6e56c5f"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/setup_screen/SetupThemeScreen.kt": {
+    "mtime": 1795983257.0103889,
+    "seen": 1795985141.346667,
+    "ast_hash": "3225328086fa2fbae69980a35fec1181",
+    "semantic_hash": "3225328086fa2fbae69980a35fec1181"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/storage/StorageScreen.kt": {
+    "mtime": 1795983257.0103889,
+    "seen": 1795985141.3466692,
+    "ast_hash": "01e6b98f7832ba7a85c3b8ab9d3d49b9",
+    "semantic_hash": "01e6b98f7832ba7a85c3b8ab9d3d49b9"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/storage/StorageTopBar.kt": {
+    "mtime": 1795983257.0117843,
+    "seen": 1795985141.3466716,
+    "ast_hash": "bb9a1fe3f918fb239571169e391ff7c9",
+    "semantic_hash": "bb9a1fe3f918fb239571169e391ff7c9"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/system_ui/AppBottomBar.kt": {
+    "mtime": 1795983257.0117843,
+    "seen": 1795985141.346674,
+    "ast_hash": "303b8bf0df1055c5ea66ba8754b4b2e2",
+    "semantic_hash": "303b8bf0df1055c5ea66ba8754b4b2e2"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/system_ui/AppScaffold.kt": {
+    "mtime": 1795983257.0120962,
+    "seen": 1795985141.3466759,
+    "ast_hash": "e2e102ea9f8307e722ad2d4f4499cd8f",
+    "semantic_hash": "e2e102ea9f8307e722ad2d4f4499cd8f"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/system_ui/AppTopBar.kt": {
+    "mtime": 1795983257.0120962,
+    "seen": 1795985141.3466783,
+    "ast_hash": "cd1c2ecb0098199cb57eb71b26d89fa7",
+    "semantic_hash": "cd1c2ecb0098199cb57eb71b26d89fa7"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/terms_conditions/TermsConditionsBottomBar.kt": {
+    "mtime": 1795983257.0120962,
+    "seen": 1795985141.3466809,
+    "ast_hash": "c1366f52ed58fbc32c09b7d11e6dd9ba",
+    "semantic_hash": "c1366f52ed58fbc32c09b7d11e6dd9ba"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/terms_conditions/TermsConditionsScreen.kt": {
+    "mtime": 1795983257.0125961,
+    "seen": 1795985141.346683,
+    "ast_hash": "983e07dd067010751b637576944ae1d3",
+    "semantic_hash": "983e07dd067010751b637576944ae1d3"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/terms_conditions/TermsConditionsTopBar.kt": {
+    "mtime": 1795983257.0125961,
+    "seen": 1795985141.3466856,
+    "ast_hash": "c4c624cbcada53d76dec6d16cb9085c7",
+    "semantic_hash": "c4c624cbcada53d76dec6d16cb9085c7"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/theme_preview/ColorShowcaseScreen.kt": {
+    "mtime": 1795983257.0125961,
+    "seen": 1795985141.3466878,
+    "ast_hash": "43d58ccdcd58c978def78ad1639782fb",
+    "semantic_hash": "43d58ccdcd58c978def78ad1639782fb"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/screens/web_search/WebSearchCard.kt": {
+    "mtime": 1795983257.0125961,
+    "seen": 1795985141.34669,
+    "ast_hash": "94b430b17521805792488ed22c25077e",
+    "semantic_hash": "94b430b17521805792488ed22c25077e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/theme/ColorPalettes.kt": {
+    "mtime": 1795983257.0125961,
+    "seen": 1795985141.3466926,
+    "ast_hash": "3956bf1d85909ddaae0dd9770167b144",
+    "semantic_hash": "3956bf1d85909ddaae0dd9770167b144"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/theme/Dimens.kt": {
+    "mtime": 1795983257.0137486,
+    "seen": 1795985141.346695,
+    "ast_hash": "ca913db299c7ea9b956946c741072be5",
+    "semantic_hash": "ca913db299c7ea9b956946c741072be5"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/theme/Motion.kt": {
+    "mtime": 1795983257.0137486,
+    "seen": 1795985141.3466969,
+    "ast_hash": "359ca84a2b743ababaf13c92dcc0c43c",
+    "semantic_hash": "359ca84a2b743ababaf13c92dcc0c43c"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/theme/Shapes.kt": {
+    "mtime": 1795983257.0137486,
+    "seen": 1795985141.3466992,
+    "ast_hash": "1c303bd364d96069e9407437a53b8193",
+    "semantic_hash": "1c303bd364d96069e9407437a53b8193"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/theme/Theme.kt": {
+    "mtime": 1795983257.0137486,
+    "seen": 1795985141.3467016,
+    "ast_hash": "455383f2a56526128bd9774846cf3ac5",
+    "semantic_hash": "455383f2a56526128bd9774846cf3ac5"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/theme/Type.kt": {
+    "mtime": 1795983257.0137486,
+    "seen": 1795985141.3467035,
+    "ast_hash": "8d882b2d08823e036352e2e1bc556e56",
+    "semantic_hash": "8d882b2d08823e036352e2e1bc556e56"
+  },
+  "app/src/main/java/com/dark/tool_neuron/ui/util/WindowMetrics.kt": {
+    "mtime": 1795983257.0137486,
+    "seen": 1795985141.3467062,
+    "ast_hash": "1fb5cbb7527c7efd88140dcf9ae23fef",
+    "semantic_hash": "1fb5cbb7527c7efd88140dcf9ae23fef"
+  },
+  "app/src/main/java/com/dark/tool_neuron/util/ChatExporter.kt": {
+    "mtime": 1795983257.0137486,
+    "seen": 1795985141.3467083,
+    "ast_hash": "d27cbad87f416306c1d7dc1d130d31f3",
+    "semantic_hash": "d27cbad87f416306c1d7dc1d130d31f3"
+  },
+  "app/src/main/java/com/dark/tool_neuron/util/ChatShareHelper.kt": {
+    "mtime": 1795983257.0148184,
+    "seen": 1795985141.3467102,
+    "ast_hash": "dee655c060331b22e83194771beb0d0a",
+    "semantic_hash": "dee655c060331b22e83194771beb0d0a"
+  },
+  "app/src/main/java/com/dark/tool_neuron/util/EmbeddingModelDetector.kt": {
+    "mtime": 1795983257.0148184,
+    "seen": 1795985141.3467126,
+    "ast_hash": "17a5c313d55c02f07a57155e0f5f9e34",
+    "semantic_hash": "17a5c313d55c02f07a57155e0f5f9e34"
+  },
+  "app/src/main/java/com/dark/tool_neuron/util/FormatUtils.kt": {
+    "mtime": 1795983257.0148184,
+    "seen": 1795985141.3467147,
+    "ast_hash": "f835d56a7a20429266567fb833bd6ead",
+    "semantic_hash": "f835d56a7a20429266567fb833bd6ead"
+  },
+  "app/src/main/java/com/dark/tool_neuron/util/ImageExport.kt": {
+    "mtime": 1795983257.0148184,
+    "seen": 1795985141.3467171,
+    "ast_hash": "ebf432068338bcae1a52f66190e6070f",
+    "semantic_hash": "ebf432068338bcae1a52f66190e6070f"
+  },
+  "app/src/main/java/com/dark/tool_neuron/util/MarkdownStripper.kt": {
+    "mtime": 1795983257.0148184,
+    "seen": 1795985141.3467193,
+    "ast_hash": "16992c47c6fba560dda6e7ce4b45840b",
+    "semantic_hash": "16992c47c6fba560dda6e7ce4b45840b"
+  },
+  "app/src/main/java/com/dark/tool_neuron/util/SecureClipboard.kt": {
+    "mtime": 1795983257.0148184,
+    "seen": 1795985141.3467216,
+    "ast_hash": "ddc47abe5564c587095cba077b6962d4",
+    "semantic_hash": "ddc47abe5564c587095cba077b6962d4"
+  },
+  "app/src/main/java/com/dark/tool_neuron/util/VlmPaths.kt": {
+    "mtime": 1795983257.0148184,
+    "seen": 1795985141.3467238,
+    "ast_hash": "66c208594b6ad5ea31ab55f8e06bbc61",
+    "semantic_hash": "66c208594b6ad5ea31ab55f8e06bbc61"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/DownloadsViewModel.kt": {
+    "mtime": 1795983257.0148184,
+    "seen": 1795985141.3467262,
+    "ast_hash": "6d10ba9bb700a9197e22ed0ec8eb8342",
+    "semantic_hash": "6d10ba9bb700a9197e22ed0ec8eb8342"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/HfExplorerViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467286,
+    "ast_hash": "d8d5aaf4f5c1444f7626d1168f6c06ec",
+    "semantic_hash": "d8d5aaf4f5c1444f7626d1168f6c06ec"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/HomeViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467307,
+    "ast_hash": "2cec99dcd4494c012e45bfb90db29756",
+    "semantic_hash": "2cec99dcd4494c012e45bfb90db29756"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/ImageTaskViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.346733,
+    "ast_hash": "398d3a2ac5022b6c9fce59317cfc6641",
+    "semantic_hash": "398d3a2ac5022b6c9fce59317cfc6641"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/ModelStoreViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467357,
+    "ast_hash": "d3d8558c9505982177f7503478c35440",
+    "semantic_hash": "d3d8558c9505982177f7503478c35440"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/PasswordViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467376,
+    "ast_hash": "cc9a0f9b72101acfa5cbf404bc8bca4e",
+    "semantic_hash": "cc9a0f9b72101acfa5cbf404bc8bca4e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/PluginHubViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467398,
+    "ast_hash": "cb8807e351b4d0a28cd4bcfe6d06fa2c",
+    "semantic_hash": "cb8807e351b4d0a28cd4bcfe6d06fa2c"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/PluginInstallViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.346742,
+    "ast_hash": "ac80cda27d0a6ad1e8933d767c48d649",
+    "semantic_hash": "ac80cda27d0a6ad1e8933d767c48d649"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/RagDebugViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.346744,
+    "ast_hash": "e0502ec866e7b92e7b517058ba8d2c3e",
+    "semantic_hash": "e0502ec866e7b92e7b517058ba8d2c3e"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/ScaffoldViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467464,
+    "ast_hash": "fffc898f7853917b3f08cb9600d79f91",
+    "semantic_hash": "fffc898f7853917b3f08cb9600d79f91"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/ServerViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467484,
+    "ast_hash": "1956e30f078f6b068c12e47eeb22ba77",
+    "semantic_hash": "1956e30f078f6b068c12e47eeb22ba77"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/SettingsViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467507,
+    "ast_hash": "f52134ac4de2372b598428df8c09129d",
+    "semantic_hash": "f52134ac4de2372b598428df8c09129d"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/SetupRagViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.346753,
+    "ast_hash": "ff58f80e205e28fa797296a9e9318989",
+    "semantic_hash": "ff58f80e205e28fa797296a9e9318989"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/SetupThemeViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.346755,
+    "ast_hash": "df0f884d7b6d00c0c2e31a3739ebec8a",
+    "semantic_hash": "df0f884d7b6d00c0c2e31a3739ebec8a"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/SetupViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467572,
+    "ast_hash": "e3c6fa55cf9016fc6d10edc70c99fd74",
+    "semantic_hash": "e3c6fa55cf9016fc6d10edc70c99fd74"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/StorageViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467593,
+    "ast_hash": "ba7fb9d48095f647c7d8a2e77a19bc14",
+    "semantic_hash": "ba7fb9d48095f647c7d8a2e77a19bc14"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/TermsConditionsViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467615,
+    "ast_hash": "d7b1451e73e61735892334066a21550d",
+    "semantic_hash": "d7b1451e73e61735892334066a21550d"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/ThemingViewModel.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467638,
+    "ast_hash": "7137340d524069c5e3fe801290d8c5af",
+    "semantic_hash": "7137340d524069c5e3fe801290d8c5af"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/WebSearchCoordinator.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.346766,
+    "ast_hash": "40d6b8bbf2652b35f24e2507efab764d",
+    "semantic_hash": "40d6b8bbf2652b35f24e2507efab764d"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/home_vm/HomeScreenState.kt": {
+    "mtime": 1795983257.015745,
+    "seen": 1795985141.3467681,
+    "ast_hash": "a6935d7d29eb4e8d9b3bb76c6645c2c7",
+    "semantic_hash": "a6935d7d29eb4e8d9b3bb76c6645c2c7"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/home_vm/InferenceCoordinator.kt": {
+    "mtime": 1795983257.018459,
+    "seen": 1795985141.3467705,
+    "ast_hash": "1c0bcac28810c2436317e06e8eee2031",
+    "semantic_hash": "1c0bcac28810c2436317e06e8eee2031"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/home_vm/ModelSessionManager.kt": {
+    "mtime": 1795983257.018459,
+    "seen": 1795985141.3467724,
+    "ast_hash": "b9cac75eb9e508ba68b8f94faf5f71c4",
+    "semantic_hash": "b9cac75eb9e508ba68b8f94faf5f71c4"
+  },
+  "app/src/main/java/com/dark/tool_neuron/viewmodel/home_vm/ToolCallCoordinator.kt": {
+    "mtime": 1795983257.018459,
+    "seen": 1795985141.346775,
+    "ast_hash": "43fc6acb9b4a3920a0daa44b01549b5a",
+    "semantic_hash": "43fc6acb9b4a3920a0daa44b01549b5a"
+  },
+  "app/src/main/java/com/dark/tool_neuron/voice/SttRecorder.kt": {
+    "mtime": 1795983257.018459,
+    "seen": 1795985141.3467772,
+    "ast_hash": "746f930f1ebb42ebdace0418e4198f55",
+    "semantic_hash": "746f930f1ebb42ebdace0418e4198f55"
+  },
+  "app/src/main/java/com/dark/tool_neuron/voice/TtsPlayer.kt": {
+    "mtime": 1795983257.0192196,
+    "seen": 1795985141.3467793,
+    "ast_hash": "750826f5cf89a9652d66ce48b562e450",
+    "semantic_hash": "750826f5cf89a9652d66ce48b562e450"
+  },
+  "app/src/main/java/com/dark/tool_neuron/voice/VoiceArchive.kt": {
+    "mtime": 1795983257.0192196,
+    "seen": 1795985141.346782,
+    "ast_hash": "7f25323f0df1907ee3bb7038f4acd5dc",
+    "semantic_hash": "7f25323f0df1907ee3bb7038f4acd5dc"
+  },
+  "app/src/main/java/com/dark/tool_neuron/voice/VoiceModelManager.kt": {
+    "mtime": 1795983257.0192196,
+    "seen": 1795985141.346784,
+    "ast_hash": "ef12c9ea7e0cc940a004f990f7b897a1",
+    "semantic_hash": "ef12c9ea7e0cc940a004f990f7b897a1"
+  },
+  "app/src/test/java/com/dark/tool_neuron/EmbeddingCandidateOrderTest.kt": {
+    "mtime": 1795983257.0447314,
+    "seen": 1795985141.3467863,
+    "ast_hash": "909aaacb5e2ef8a3ac12d0ce151ec62c",
+    "semantic_hash": "909aaacb5e2ef8a3ac12d0ce151ec62c"
+  },
+  "app/src/test/java/com/dark/tool_neuron/EmbeddingModelDetectorTest.kt": {
+    "mtime": 1795983257.045035,
+    "seen": 1795985141.3467886,
+    "ast_hash": "7d03ae5b0a69babac1871099ce6f9e54",
+    "semantic_hash": "7d03ae5b0a69babac1871099ce6f9e54"
+  },
+  "app/src/test/java/com/dark/tool_neuron/ExampleUnitTest.kt": {
+    "mtime": 1795983257.045035,
+    "seen": 1795985141.346791,
+    "ast_hash": "2f4da63d9d5dd346da69c58f575b393c",
+    "semantic_hash": "2f4da63d9d5dd346da69c58f575b393c"
+  },
+  "app/src/test/java/com/dark/tool_neuron/ModelMemoryCheckTest.kt": {
+    "mtime": 1795983257.045035,
+    "seen": 1795985141.346793,
+    "ast_hash": "30dcf41a9f2ca09d902826f33690a140",
+    "semantic_hash": "30dcf41a9f2ca09d902826f33690a140"
+  },
+  "app/src/test/java/com/dark/tool_neuron/ModelSizeSortTest.kt": {
+    "mtime": 1795983257.045035,
+    "seen": 1795985141.346795,
+    "ast_hash": "f0334f5dc77fd1064d0d5a8fe04a0e2b",
+    "semantic_hash": "f0334f5dc77fd1064d0d5a8fe04a0e2b"
+  },
+  "build.gradle.kts": {
+    "mtime": 1795983257.045035,
+    "seen": 1795985141.3467972,
+    "ast_hash": "22efafd62020003bdb033010e374fe0c",
+    "semantic_hash": "22efafd62020003bdb033010e374fe0c"
+  },
+  "download_manager/build.gradle.kts": {
+    "mtime": 1795983257.045811,
+    "seen": 1795985141.3468056,
+    "ast_hash": "99091f5eff471fda3516ebbec81b2fad",
+    "semantic_hash": "99091f5eff471fda3516ebbec81b2fad"
+  },
+  "download_manager/src/androidTest/java/com/dark/download_manager/ExampleInstrumentedTest.kt": {
+    "mtime": 1795983257.0469325,
+    "seen": 1795985141.3468077,
+    "ast_hash": "887a9aa1577b5cf90d8587be5bbc4c5e",
+    "semantic_hash": "887a9aa1577b5cf90d8587be5bbc4c5e"
+  },
+  "download_manager/src/main/cpp/download_engine.cpp": {
+    "mtime": 1795983257.0475001,
+    "seen": 1795985141.34681,
+    "ast_hash": "46fb9c3f3b03500a985d6c563f448d4d",
+    "semantic_hash": "46fb9c3f3b03500a985d6c563f448d4d"
+  },
+  "download_manager/src/main/cpp/download_engine.h": {
+    "mtime": 1795983257.0475001,
+    "seen": 1795985141.3468125,
+    "ast_hash": "f074861985138b37b9fa9c84a18944d0",
+    "semantic_hash": "f074861985138b37b9fa9c84a18944d0"
+  },
+  "download_manager/src/main/cpp/download_manager.cpp": {
+    "mtime": 1795983257.0475001,
+    "seen": 1795985141.3468146,
+    "ast_hash": "bf2e3b84e5bc8dd5296f03fe2cfa6ff6",
+    "semantic_hash": "bf2e3b84e5bc8dd5296f03fe2cfa6ff6"
+  },
+  "download_manager/src/main/cpp/download_task.h": {
+    "mtime": 1795983257.0475001,
+    "seen": 1795985141.346817,
+    "ast_hash": "694c1ab4ecbe29ac32b765f8207c8050",
+    "semantic_hash": "694c1ab4ecbe29ac32b765f8207c8050"
+  },
+  "download_manager/src/main/cpp/persistence.cpp": {
+    "mtime": 1795983257.0475001,
+    "seen": 1795985141.3468194,
+    "ast_hash": "689c3850bf63cc9c0a110d0f220a6b44",
+    "semantic_hash": "689c3850bf63cc9c0a110d0f220a6b44"
+  },
+  "download_manager/src/main/cpp/persistence.h": {
+    "mtime": 1795983257.0475001,
+    "seen": 1795985141.3468215,
+    "ast_hash": "7008b47c6e9fde45fad367349599a5a5",
+    "semantic_hash": "7008b47c6e9fde45fad367349599a5a5"
+  },
+  "download_manager/src/main/java/com/dark/download_manager/Format.kt": {
+    "mtime": 1795983257.0486395,
+    "seen": 1795985141.3468237,
+    "ast_hash": "619f4eabc5873ef4a95e8efbefad2418",
+    "semantic_hash": "619f4eabc5873ef4a95e8efbefad2418"
+  },
+  "download_manager/src/main/java/com/dark/download_manager/HxdManager.kt": {
+    "mtime": 1795983257.0488892,
+    "seen": 1795985141.346826,
+    "ast_hash": "06c708312abb0a88f3a6e12161743658",
+    "semantic_hash": "06c708312abb0a88f3a6e12161743658"
+  },
+  "download_manager/src/main/java/com/dark/download_manager/HxdNotification.kt": {
+    "mtime": 1795983257.0488892,
+    "seen": 1795985141.3468282,
+    "ast_hash": "6dd4cda2cace0042b5b7e60ec3a7fa8e",
+    "semantic_hash": "6dd4cda2cace0042b5b7e60ec3a7fa8e"
+  },
+  "download_manager/src/main/java/com/dark/download_manager/HxdService.kt": {
+    "mtime": 1795983257.0488892,
+    "seen": 1795985141.3468306,
+    "ast_hash": "78f991f01096b09eec5f251b3a0322d0",
+    "semantic_hash": "78f991f01096b09eec5f251b3a0322d0"
+  },
+  "download_manager/src/main/java/com/dark/download_manager/NativeLib.kt": {
+    "mtime": 1795983257.0488892,
+    "seen": 1795985141.3468328,
+    "ast_hash": "a5a6bb522c40adcce5905ed177c495be",
+    "semantic_hash": "a5a6bb522c40adcce5905ed177c495be"
+  },
+  "download_manager/src/test/java/com/dark/download_manager/ExampleUnitTest.kt": {
+    "mtime": 1795983257.049913,
+    "seen": 1795985141.346835,
+    "ast_hash": "cc06643f20f16d20194a478df83a78de",
+    "semantic_hash": "cc06643f20f16d20194a478df83a78de"
+  },
+  "gradlew": {
+    "mtime": 1795983257.0510323,
+    "seen": 1795985141.346837,
+    "ast_hash": "266606e78242737ef3da02a80ea0564d",
+    "semantic_hash": "266606e78242737ef3da02a80ea0564d"
+  },
+  "hxs/build.gradle.kts": {
+    "mtime": 1795983257.0515287,
+    "seen": 1795985141.3468392,
+    "ast_hash": "eae9b8b9d2e7617ae713030961d25e4b",
+    "semantic_hash": "eae9b8b9d2e7617ae713030961d25e4b"
+  },
+  "hxs/src/androidTest/java/com/dark/hxs/HexStorageTest.kt": {
+    "mtime": 1795983257.0522778,
+    "seen": 1795985141.3468413,
+    "ast_hash": "87a9a46aaf9b11cc645e113fe8702536",
+    "semantic_hash": "87a9a46aaf9b11cc645e113fe8702536"
+  },
+  "hxs/src/androidTest/java/com/dark/hxs/HxsRecordTest.kt": {
+    "mtime": 1795983257.0525682,
+    "seen": 1795985141.3468435,
+    "ast_hash": "f28a0f7b6e3ca603d985d73af9bad3e6",
+    "semantic_hash": "f28a0f7b6e3ca603d985d73af9bad3e6"
+  },
+  "hxs/src/main/cpp/collection.cpp": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.3468456,
+    "ast_hash": "f139be9375a8e7015dc30c92be6f103d",
+    "semantic_hash": "f139be9375a8e7015dc30c92be6f103d"
+  },
+  "hxs/src/main/cpp/collection.h": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.346848,
+    "ast_hash": "24b15034ed0897c6a88cd9d42a119227",
+    "semantic_hash": "24b15034ed0897c6a88cd9d42a119227"
+  },
+  "hxs/src/main/cpp/hxs.cpp": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.3468502,
+    "ast_hash": "8d779189ff5a7bd1fa4ee37bbb1e22ce",
+    "semantic_hash": "8d779189ff5a7bd1fa4ee37bbb1e22ce"
+  },
+  "hxs/src/main/cpp/index.cpp": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.3468523,
+    "ast_hash": "3d3c39918efcf1937dd9a01f17e1fc09",
+    "semantic_hash": "3d3c39918efcf1937dd9a01f17e1fc09"
+  },
+  "hxs/src/main/cpp/index.h": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.3468547,
+    "ast_hash": "d154ddf89e5ecf1de679bd0d23188131",
+    "semantic_hash": "d154ddf89e5ecf1de679bd0d23188131"
+  },
+  "hxs/src/main/cpp/manifest.cpp": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.3468566,
+    "ast_hash": "a474b7c6cdcc478e906dd095784a69d2",
+    "semantic_hash": "a474b7c6cdcc478e906dd095784a69d2"
+  },
+  "hxs/src/main/cpp/manifest.h": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.346859,
+    "ast_hash": "e219a61876d58b569d7d592309dd558a",
+    "semantic_hash": "e219a61876d58b569d7d592309dd558a"
+  },
+  "hxs/src/main/cpp/rag_keyword.cpp": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.3468611,
+    "ast_hash": "84748a9b1354849faee22a737b3a3bec",
+    "semantic_hash": "84748a9b1354849faee22a737b3a3bec"
+  },
+  "hxs/src/main/cpp/rag_keyword.h": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.346863,
+    "ast_hash": "61476f5634b32f1db73359869cce3054",
+    "semantic_hash": "61476f5634b32f1db73359869cce3054"
+  },
+  "hxs/src/main/cpp/wal.cpp": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.3468654,
+    "ast_hash": "03df550a7d73b02d9d615a5e4f346df7",
+    "semantic_hash": "03df550a7d73b02d9d615a5e4f346df7"
+  },
+  "hxs/src/main/cpp/wal.h": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.3468676,
+    "ast_hash": "450e8a5e7a00ac9944ccbbe2c69c995f",
+    "semantic_hash": "450e8a5e7a00ac9944ccbbe2c69c995f"
+  },
+  "hxs/src/main/cpp/wire_format.cpp": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.3468695,
+    "ast_hash": "31e7dd58f7e587d3819c7684e810dd53",
+    "semantic_hash": "31e7dd58f7e587d3819c7684e810dd53"
+  },
+  "hxs/src/main/cpp/wire_format.h": {
+    "mtime": 1795983257.0532305,
+    "seen": 1795985141.3468719,
+    "ast_hash": "15965d6f5ebcfd75dd9908f208833169",
+    "semantic_hash": "15965d6f5ebcfd75dd9908f208833169"
+  },
+  "hxs/src/main/java/com/dark/hxs/HexStorage.kt": {
+    "mtime": 1795983257.0554397,
+    "seen": 1795985141.346874,
+    "ast_hash": "28614c3c997f08254052d0495d462bc5",
+    "semantic_hash": "28614c3c997f08254052d0495d462bc5"
+  },
+  "hxs/src/test/java/com/dark/hxs/ExampleUnitTest.kt": {
+    "mtime": 1795983257.0560503,
+    "seen": 1795985141.3468761,
+    "ast_hash": "50eb0bbab16fd0f4a87189b245694ea9",
+    "semantic_hash": "50eb0bbab16fd0f4a87189b245694ea9"
+  },
+  "hxs_encryptor/build.gradle.kts": {
+    "mtime": 1795983257.0564492,
+    "seen": 1795985141.3468788,
+    "ast_hash": "0aeb360e2bd3f92a726f97c4c9cd2b0f",
+    "semantic_hash": "0aeb360e2bd3f92a726f97c4c9cd2b0f"
+  },
+  "hxs_encryptor/src/androidTest/java/com/dark/hxs_encryptor/HxsEncryptorTest.kt": {
+    "mtime": 1795983257.057438,
+    "seen": 1795985141.346881,
+    "ast_hash": "4778fdfac72fa8493cec29f917178c1a",
+    "semantic_hash": "4778fdfac72fa8493cec29f917178c1a"
+  },
+  "hxs_encryptor/src/main/cpp/argon2.cpp": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3468833,
+    "ast_hash": "0b31b3ab2eac01cc5af6ab783e1b2e07",
+    "semantic_hash": "0b31b3ab2eac01cc5af6ab783e1b2e07"
+  },
+  "hxs_encryptor/src/main/cpp/argon2.h": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3468857,
+    "ast_hash": "c7e584d62c4f7cf843fe9625c8331dc7",
+    "semantic_hash": "c7e584d62c4f7cf843fe9625c8331dc7"
+  },
+  "hxs_encryptor/src/main/cpp/auth.cpp": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3468876,
+    "ast_hash": "789ce3b545ff958db017370b557d2d47",
+    "semantic_hash": "789ce3b545ff958db017370b557d2d47"
+  },
+  "hxs_encryptor/src/main/cpp/auth.h": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.34689,
+    "ast_hash": "161f4f803b5dcc7f852bb4545ed5cd44",
+    "semantic_hash": "161f4f803b5dcc7f852bb4545ed5cd44"
+  },
+  "hxs_encryptor/src/main/cpp/boot_integrity.cpp": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3468924,
+    "ast_hash": "c02b6497c1cd2c07205239200d8f756c",
+    "semantic_hash": "c02b6497c1cd2c07205239200d8f756c"
+  },
+  "hxs_encryptor/src/main/cpp/boot_integrity.h": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3468943,
+    "ast_hash": "27bfbebf5519ba79756ba526666a50a3",
+    "semantic_hash": "27bfbebf5519ba79756ba526666a50a3"
+  },
+  "hxs_encryptor/src/main/cpp/crypto_engine.cpp": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3468964,
+    "ast_hash": "1fa9a6d784ae26b513a7c33da4241aef",
+    "semantic_hash": "1fa9a6d784ae26b513a7c33da4241aef"
+  },
+  "hxs_encryptor/src/main/cpp/crypto_engine.h": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.346899,
+    "ast_hash": "fdfc34d3e8805a1055f3e2e3ac09957e",
+    "semantic_hash": "fdfc34d3e8805a1055f3e2e3ac09957e"
+  },
+  "hxs_encryptor/src/main/cpp/hxs_encryptor.cpp": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.346901,
+    "ast_hash": "8fe491bd9a8da953fd9c625ee09b7ace",
+    "semantic_hash": "8fe491bd9a8da953fd9c625ee09b7ace"
+  },
+  "hxs_encryptor/src/main/cpp/integrity.cpp": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3469033,
+    "ast_hash": "fc3eaecf6219a3d82a483f65ca9ff6ac",
+    "semantic_hash": "fc3eaecf6219a3d82a483f65ca9ff6ac"
+  },
+  "hxs_encryptor/src/main/cpp/integrity.h": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3469052,
+    "ast_hash": "915b53bb9cf0d5d7ee31c9b79ec117e4",
+    "semantic_hash": "915b53bb9cf0d5d7ee31c9b79ec117e4"
+  },
+  "hxs_encryptor/src/main/cpp/memory_guard.cpp": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3469076,
+    "ast_hash": "391261ba774ca331da88e2b5f1134be4",
+    "semantic_hash": "391261ba774ca331da88e2b5f1134be4"
+  },
+  "hxs_encryptor/src/main/cpp/memory_guard.h": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3469102,
+    "ast_hash": "f338882b4c70884ddf151c5ab5dfcd4d",
+    "semantic_hash": "f338882b4c70884ddf151c5ab5dfcd4d"
+  },
+  "hxs_encryptor/src/main/cpp/policy_engine.cpp": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3469121,
+    "ast_hash": "2b756e46131f5b1165d5fcbda46cea65",
+    "semantic_hash": "2b756e46131f5b1165d5fcbda46cea65"
+  },
+  "hxs_encryptor/src/main/cpp/policy_engine.h": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3469143,
+    "ast_hash": "c2fbd45da6d00b3ce889e1ef5a4ffccc",
+    "semantic_hash": "c2fbd45da6d00b3ce889e1ef5a4ffccc"
+  },
+  "hxs_encryptor/src/main/cpp/pq_kem.cpp": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.346917,
+    "ast_hash": "aef4ef878b06036122b75888fa190d02",
+    "semantic_hash": "aef4ef878b06036122b75888fa190d02"
+  },
+  "hxs_encryptor/src/main/cpp/pq_kem.h": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.346919,
+    "ast_hash": "60cbc2e48664a9b6b6915463d930f1f0",
+    "semantic_hash": "60cbc2e48664a9b6b6915463d930f1f0"
+  },
+  "hxs_encryptor/src/main/cpp/pq_sign.cpp": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3469214,
+    "ast_hash": "ab5cfb6bf2520f8d34666435b5b5b7ae",
+    "semantic_hash": "ab5cfb6bf2520f8d34666435b5b5b7ae"
+  },
+  "hxs_encryptor/src/main/cpp/pq_sign.h": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3469238,
+    "ast_hash": "299d20fde1c1c116436ff6a16b42b21d",
+    "semantic_hash": "299d20fde1c1c116436ff6a16b42b21d"
+  },
+  "hxs_encryptor/src/main/cpp/xor_str.h": {
+    "mtime": 1795983257.0581472,
+    "seen": 1795985141.3469257,
+    "ast_hash": "6f5f5276a098130176fe903b3da4fb9b",
+    "semantic_hash": "6f5f5276a098130176fe903b3da4fb9b"
+  },
+  "hxs_encryptor/src/main/java/com/dark/hxs_encryptor/AuthNative.kt": {
+    "mtime": 1795983257.060411,
+    "seen": 1795985141.3469412,
+    "ast_hash": "fc6a00a58986cc73b7c5c3337fb8f2ec",
+    "semantic_hash": "fc6a00a58986cc73b7c5c3337fb8f2ec"
+  },
+  "hxs_encryptor/src/main/java/com/dark/hxs_encryptor/BootIntegrity.kt": {
+    "mtime": 1795983257.0605762,
+    "seen": 1795985141.3469431,
+    "ast_hash": "ddf03562be320902ee470306d31d79eb",
+    "semantic_hash": "ddf03562be320902ee470306d31d79eb"
+  },
+  "hxs_encryptor/src/main/java/com/dark/hxs_encryptor/HxsEncryptor.kt": {
+    "mtime": 1795983257.0605762,
+    "seen": 1795985141.3469455,
+    "ast_hash": "85a0fc1516a2634a95ccbb6f1a0770dc",
+    "semantic_hash": "85a0fc1516a2634a95ccbb6f1a0770dc"
+  },
+  "hxs_encryptor/src/main/java/com/dark/hxs_encryptor/PolicyEngine.kt": {
+    "mtime": 1795983257.0605762,
+    "seen": 1795985141.346948,
+    "ast_hash": "d16ba2335058ebe838921a80ee5ad7b8",
+    "semantic_hash": "d16ba2335058ebe838921a80ee5ad7b8"
+  },
+  "hxs_encryptor/src/test/java/com/dark/hxs_encryptor/ExampleUnitTest.kt": {
+    "mtime": 1795983257.061203,
+    "seen": 1795985141.3469498,
+    "ast_hash": "d47f081c67eb4004391d2c96fe7413bf",
+    "semantic_hash": "d47f081c67eb4004391d2c96fe7413bf"
+  },
+  "native-server/build.gradle.kts": {
+    "mtime": 1795983257.3223255,
+    "seen": 1795985141.3469522,
+    "ast_hash": "4fe21acd45210caa379e5e81ea296340",
+    "semantic_hash": "4fe21acd45210caa379e5e81ea296340"
+  },
+  "native-server/src/androidTest/java/com/dark/native_server/ExampleInstrumentedTest.kt": {
+    "mtime": 1795983257.322709,
+    "seen": 1795985141.3469543,
+    "ast_hash": "93010b0e97fb4ebbf459dd24b578da11",
+    "semantic_hash": "93010b0e97fb4ebbf459dd24b578da11"
+  },
+  "native-server/src/main/cpp/gen_session.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469565,
+    "ast_hash": "adf309c7844bbc41482f3220ea34d6b5",
+    "semantic_hash": "adf309c7844bbc41482f3220ea34d6b5"
+  },
+  "native-server/src/main/cpp/gen_session.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469636,
+    "ast_hash": "5c2d35904aee12240e56e1e1330b88cd",
+    "semantic_hash": "5c2d35904aee12240e56e1e1330b88cd"
+  },
+  "native-server/src/main/cpp/jvm_bridge.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.346966,
+    "ast_hash": "8c53d37367c5179b36bb4c7cc5b4f6f6",
+    "semantic_hash": "8c53d37367c5179b36bb4c7cc5b4f6f6"
+  },
+  "native-server/src/main/cpp/jvm_bridge.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469682,
+    "ast_hash": "8ee2d4f999f756fd5a3cd733274f6548",
+    "semantic_hash": "8ee2d4f999f756fd5a3cd733274f6548"
+  },
+  "native-server/src/main/cpp/native_server.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.34697,
+    "ast_hash": "d11058ee3ba86e0479f9e7c67befe598",
+    "semantic_hash": "d11058ee3ba86e0479f9e7c67befe598"
+  },
+  "native-server/src/main/cpp/openai_schema.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469725,
+    "ast_hash": "e8e803e06e25958bf2b900d37de68ada",
+    "semantic_hash": "e8e803e06e25958bf2b900d37de68ada"
+  },
+  "native-server/src/main/cpp/openai_schema.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469746,
+    "ast_hash": "b214e8376a4302af00f5fb9b145805e7",
+    "semantic_hash": "b214e8376a4302af00f5fb9b145805e7"
+  },
+  "native-server/src/main/cpp/reply_session.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.346977,
+    "ast_hash": "fa3581ed9f04933de34443e9450b45f0",
+    "semantic_hash": "fa3581ed9f04933de34443e9450b45f0"
+  },
+  "native-server/src/main/cpp/reply_session.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469791,
+    "ast_hash": "5a8c49e06bc01feb8afc54f45c13235c",
+    "semantic_hash": "5a8c49e06bc01feb8afc54f45c13235c"
+  },
+  "native-server/src/main/cpp/server_audit.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469815,
+    "ast_hash": "3190d1f62d15d15ecb629d19b8f7d0dc",
+    "semantic_hash": "3190d1f62d15d15ecb629d19b8f7d0dc"
+  },
+  "native-server/src/main/cpp/server_audit.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.346984,
+    "ast_hash": "52424b12700ce0cdae93e26ef6e1434b",
+    "semantic_hash": "52424b12700ce0cdae93e26ef6e1434b"
+  },
+  "native-server/src/main/cpp/server_auth.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.346986,
+    "ast_hash": "73fd0831cb9a92014995f720b990b202",
+    "semantic_hash": "73fd0831cb9a92014995f720b990b202"
+  },
+  "native-server/src/main/cpp/server_auth.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469882,
+    "ast_hash": "f43bc905ce7babb0fc6ea3f3f518c65e",
+    "semantic_hash": "f43bc905ce7babb0fc6ea3f3f518c65e"
+  },
+  "native-server/src/main/cpp/server_core.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469903,
+    "ast_hash": "fd015536d34b4191456c049f160ea052",
+    "semantic_hash": "fd015536d34b4191456c049f160ea052"
+  },
+  "native-server/src/main/cpp/server_core.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469925,
+    "ast_hash": "6fcfccc1883e8309be1228e031f659e5",
+    "semantic_hash": "6fcfccc1883e8309be1228e031f659e5"
+  },
+  "native-server/src/main/cpp/server_crypto.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469944,
+    "ast_hash": "68ea055fb9bec9f4bc5f7ab291327a88",
+    "semantic_hash": "68ea055fb9bec9f4bc5f7ab291327a88"
+  },
+  "native-server/src/main/cpp/server_crypto.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469965,
+    "ast_hash": "06335bdac2c9a17adeed560e1199d19c",
+    "semantic_hash": "06335bdac2c9a17adeed560e1199d19c"
+  },
+  "native-server/src/main/cpp/server_docs.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3469987,
+    "ast_hash": "19ca948f75ebc7e58bc6371f85a83e25",
+    "semantic_hash": "19ca948f75ebc7e58bc6371f85a83e25"
+  },
+  "native-server/src/main/cpp/server_docs.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3470008,
+    "ast_hash": "ab3753bec236abfa53dbe5ba80f30639",
+    "semantic_hash": "ab3753bec236abfa53dbe5ba80f30639"
+  },
+  "native-server/src/main/cpp/server_models.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.347003,
+    "ast_hash": "fd8586aa8c3d7ce4923bd14e41b2bef5",
+    "semantic_hash": "fd8586aa8c3d7ce4923bd14e41b2bef5"
+  },
+  "native-server/src/main/cpp/server_models.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3470054,
+    "ast_hash": "a5fcc637c7624e97bd88e9eb6d73d1ef",
+    "semantic_hash": "a5fcc637c7624e97bd88e9eb6d73d1ef"
+  },
+  "native-server/src/main/cpp/server_rate_limit.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3470075,
+    "ast_hash": "e9faac5e1d722fea26c33771860f80e7",
+    "semantic_hash": "e9faac5e1d722fea26c33771860f80e7"
+  },
+  "native-server/src/main/cpp/server_rate_limit.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3470094,
+    "ast_hash": "58b163e70253687a62eb4e00cf1266fb",
+    "semantic_hash": "58b163e70253687a62eb4e00cf1266fb"
+  },
+  "native-server/src/main/cpp/server_staging.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3470116,
+    "ast_hash": "55aeadc7c6eebd6a2eabfc96a4fdebe1",
+    "semantic_hash": "55aeadc7c6eebd6a2eabfc96a4fdebe1"
+  },
+  "native-server/src/main/cpp/server_staging.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.347014,
+    "ast_hash": "06284dd989e2d54e85e63c4288eeebcc",
+    "semantic_hash": "06284dd989e2d54e85e63c4288eeebcc"
+  },
+  "native-server/src/main/cpp/server_webui.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.347016,
+    "ast_hash": "6443c51814f07a4f0d69cd16002d92c6",
+    "semantic_hash": "6443c51814f07a4f0d69cd16002d92c6"
+  },
+  "native-server/src/main/cpp/server_webui.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3470182,
+    "ast_hash": "f3d97f66cf6c57c9c1f6b8fa214dfe77",
+    "semantic_hash": "f3d97f66cf6c57c9c1f6b8fa214dfe77"
+  },
+  "native-server/src/main/cpp/wav_codec.cpp": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3470204,
+    "ast_hash": "b7cca3487596ecfa82b1d9f21283f151",
+    "semantic_hash": "b7cca3487596ecfa82b1d9f21283f151"
+  },
+  "native-server/src/main/cpp/wav_codec.h": {
+    "mtime": 1795983257.3231578,
+    "seen": 1795985141.3470225,
+    "ast_hash": "fe4304fe17a5b7dc20d0ec7472047c78",
+    "semantic_hash": "fe4304fe17a5b7dc20d0ec7472047c78"
+  },
+  "native-server/src/main/java/com/dark/native_server/InferenceBridge.kt": {
+    "mtime": 1795983257.3255582,
+    "seen": 1795985141.3470247,
+    "ast_hash": "9804b5583a8a496695ee6de234f1ad2c",
+    "semantic_hash": "9804b5583a8a496695ee6de234f1ad2c"
+  },
+  "native-server/src/main/java/com/dark/native_server/NativeServer.kt": {
+    "mtime": 1795983257.3257856,
+    "seen": 1795985141.3470268,
+    "ast_hash": "2adb3a6612d4e492721fb1a59395c726",
+    "semantic_hash": "2adb3a6612d4e492721fb1a59395c726"
+  },
+  "native-server/src/test/java/com/dark/native_server/ExampleUnitTest.kt": {
+    "mtime": 1795983257.3260248,
+    "seen": 1795985141.347029,
+    "ast_hash": "26faa159e3d02a741f1d2744a062b15a",
+    "semantic_hash": "26faa159e3d02a741f1d2744a062b15a"
+  },
+  "networking/build.gradle.kts": {
+    "mtime": 1795983257.3263204,
+    "seen": 1795985141.3470314,
+    "ast_hash": "b5943db7290d0b5c76033179b7938807",
+    "semantic_hash": "b5943db7290d0b5c76033179b7938807"
+  },
+  "networking/src/androidTest/java/com/dark/networking/WebNativeSmokeTest.kt": {
+    "mtime": 1795983257.3266916,
+    "seen": 1795985141.3470333,
+    "ast_hash": "4335aab2c76fabb06788ec01cae2e099",
+    "semantic_hash": "4335aab2c76fabb06788ec01cae2e099"
+  },
+  "networking/src/main/cpp/ddg_client.cpp": {
+    "mtime": 1795983257.3284442,
+    "seen": 1795985141.3470356,
+    "ast_hash": "05b3ec09a4fe3df25c898b4826a3c32f",
+    "semantic_hash": "05b3ec09a4fe3df25c898b4826a3c32f"
+  },
+  "networking/src/main/cpp/ddg_client.h": {
+    "mtime": 1795983257.3284442,
+    "seen": 1795985141.3470378,
+    "ast_hash": "cd9b08606da82d9180714ee7d2f19690",
+    "semantic_hash": "cd9b08606da82d9180714ee7d2f19690"
+  },
+  "networking/src/main/cpp/html_extract.cpp": {
+    "mtime": 1795983257.3284442,
+    "seen": 1795985141.3470397,
+    "ast_hash": "922117fc990bf701fb2f6d8de14fd29e",
+    "semantic_hash": "922117fc990bf701fb2f6d8de14fd29e"
+  },
+  "networking/src/main/cpp/html_extract.h": {
+    "mtime": 1795983257.3284442,
+    "seen": 1795985141.3470418,
+    "ast_hash": "124ea92537e8546d9344285b7283596a",
+    "semantic_hash": "124ea92537e8546d9344285b7283596a"
+  },
+  "networking/src/main/cpp/http_backend.h": {
+    "mtime": 1795983257.3284442,
+    "seen": 1795985141.347044,
+    "ast_hash": "a9761aeb731db21a2e5d6ccbe2e23c56",
+    "semantic_hash": "a9761aeb731db21a2e5d6ccbe2e23c56"
+  },
+  "networking/src/main/cpp/http_curl.cpp": {
+    "mtime": 1795983257.3284442,
+    "seen": 1795985141.3470461,
+    "ast_hash": "4ffce86f6ec2791690c6751892e26b30",
+    "semantic_hash": "4ffce86f6ec2791690c6751892e26b30"
+  },
+  "networking/src/main/cpp/http_stub.cpp": {
+    "mtime": 1795983257.3284442,
+    "seen": 1795985141.3470485,
+    "ast_hash": "15fafbf73ddfc5e30f96e00ec4b5d3b0",
+    "semantic_hash": "15fafbf73ddfc5e30f96e00ec4b5d3b0"
+  },
+  "networking/src/main/cpp/include/curl/curl.h": {
+    "mtime": 1795983257.3289857,
+    "seen": 1795985141.3470504,
+    "ast_hash": "6eb5a2ba7833232558fad9af540e21af",
+    "semantic_hash": "6eb5a2ba7833232558fad9af540e21af"
+  },
+  "networking/src/main/cpp/include/curl/curlver.h": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.3470528,
+    "ast_hash": "1a6e3135cf0de584aad53d4515026c23",
+    "semantic_hash": "1a6e3135cf0de584aad53d4515026c23"
+  },
+  "networking/src/main/cpp/include/curl/easy.h": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.3470552,
+    "ast_hash": "b08a73c9e10f424a8225e31c604da079",
+    "semantic_hash": "b08a73c9e10f424a8225e31c604da079"
+  },
+  "networking/src/main/cpp/include/curl/header.h": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.3470573,
+    "ast_hash": "4193c2c16507efc3683d0a5efcca12cc",
+    "semantic_hash": "4193c2c16507efc3683d0a5efcca12cc"
+  },
+  "networking/src/main/cpp/include/curl/mprintf.h": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.3470592,
+    "ast_hash": "a04b6acdce8c2e1e869f54364c4a947c",
+    "semantic_hash": "a04b6acdce8c2e1e869f54364c4a947c"
+  },
+  "networking/src/main/cpp/include/curl/multi.h": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.3470612,
+    "ast_hash": "3a04fc52c2466deb00073a24a44af0ec",
+    "semantic_hash": "3a04fc52c2466deb00073a24a44af0ec"
+  },
+  "networking/src/main/cpp/include/curl/options.h": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.3470635,
+    "ast_hash": "46379a6ce066b3d62af1a6089dad7dc7",
+    "semantic_hash": "46379a6ce066b3d62af1a6089dad7dc7"
+  },
+  "networking/src/main/cpp/include/curl/stdcheaders.h": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.3470657,
+    "ast_hash": "9adca0ed6338d869037aac35612627e3",
+    "semantic_hash": "9adca0ed6338d869037aac35612627e3"
+  },
+  "networking/src/main/cpp/include/curl/system.h": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.3470676,
+    "ast_hash": "810205c7e7f3de89d6515b0e5df84dc6",
+    "semantic_hash": "810205c7e7f3de89d6515b0e5df84dc6"
+  },
+  "networking/src/main/cpp/include/curl/typecheck-gcc.h": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.34707,
+    "ast_hash": "efb75e265189d3e85344c8b0b71b8043",
+    "semantic_hash": "efb75e265189d3e85344c8b0b71b8043"
+  },
+  "networking/src/main/cpp/include/curl/urlapi.h": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.347072,
+    "ast_hash": "01a3c3cd9b0780c82b004ca9901db7a6",
+    "semantic_hash": "01a3c3cd9b0780c82b004ca9901db7a6"
+  },
+  "networking/src/main/cpp/include/curl/websockets.h": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.347074,
+    "ast_hash": "38ffbbc1b89935f05a775b68c0d43526",
+    "semantic_hash": "38ffbbc1b89935f05a775b68c0d43526"
+  },
+  "networking/src/main/cpp/net_jni.cpp": {
+    "mtime": 1795983257.3297296,
+    "seen": 1795985141.3470762,
+    "ast_hash": "edf0366c3c587200a4158e366cc3fb78",
+    "semantic_hash": "edf0366c3c587200a4158e366cc3fb78"
+  },
+  "networking/src/main/cpp/url_util.cpp": {
+    "mtime": 1795983257.3606682,
+    "seen": 1795985141.3470783,
+    "ast_hash": "aa7e181f8a9a048ca929992731e5922a",
+    "semantic_hash": "aa7e181f8a9a048ca929992731e5922a"
+  },
+  "networking/src/main/cpp/url_util.h": {
+    "mtime": 1795983257.3606682,
+    "seen": 1795985141.3470802,
+    "ast_hash": "3e676d4a7949cf4ef0d1b8a3e5267bd7",
+    "semantic_hash": "3e676d4a7949cf4ef0d1b8a3e5267bd7"
+  },
+  "networking/src/main/java/com/dark/networking/WebBytesResponse.kt": {
+    "mtime": 1795983257.3656447,
+    "seen": 1795985141.3470821,
+    "ast_hash": "5eb2095866a6c527a444b42fee320bb5",
+    "semantic_hash": "5eb2095866a6c527a444b42fee320bb5"
+  },
+  "networking/src/main/java/com/dark/networking/WebNative.kt": {
+    "mtime": 1795983257.3657422,
+    "seen": 1795985141.3470845,
+    "ast_hash": "fb0d9d034ad74e9cf21ec94ef7def53f",
+    "semantic_hash": "fb0d9d034ad74e9cf21ec94ef7def53f"
+  },
+  "networking/src/main/java/com/dark/networking/WebResponse.kt": {
+    "mtime": 1795983257.3657422,
+    "seen": 1795985141.3470867,
+    "ast_hash": "d20bae6a1ec9770467d5d761ba82b823",
+    "semantic_hash": "d20bae6a1ec9770467d5d761ba82b823"
+  },
+  "networking/src/main/java/com/dark/networking/WebSearchResult.kt": {
+    "mtime": 1795983257.3657422,
+    "seen": 1795985141.3470888,
+    "ast_hash": "76c3d8801da64402ac2c12fc8368a8b6",
+    "semantic_hash": "76c3d8801da64402ac2c12fc8368a8b6"
+  },
+  "plugin-api/build.gradle.kts": {
+    "mtime": 1795983257.3662872,
+    "seen": 1795985141.3470907,
+    "ast_hash": "d3ab9ed25069ed8fb2794cba8a79a832",
+    "semantic_hash": "d3ab9ed25069ed8fb2794cba8a79a832"
+  },
+  "plugin-api/src/main/java/com/dark/plugin_api/Plugin.kt": {
+    "mtime": 1795983257.3667316,
+    "seen": 1795985141.347093,
+    "ast_hash": "9271b820adad7fadf6bc0ca1db965330",
+    "semantic_hash": "9271b820adad7fadf6bc0ca1db965330"
+  },
+  "plugin-api/src/main/java/com/dark/plugin_api/PluginCapability.kt": {
+    "mtime": 1795983257.3669357,
+    "seen": 1795985141.347095,
+    "ast_hash": "f8136d303207ed4ce1ffa32a2eacda45",
+    "semantic_hash": "f8136d303207ed4ce1ffa32a2eacda45"
+  },
+  "plugin-api/src/main/java/com/dark/plugin_api/PluginContext.kt": {
+    "mtime": 1795983257.3669357,
+    "seen": 1795985141.3470972,
+    "ast_hash": "3edaba5733173d5b7ef279a1c4593ac0",
+    "semantic_hash": "3edaba5733173d5b7ef279a1c4593ac0"
+  },
+  "plugin-api/src/main/java/com/dark/plugin_api/PluginManifest.kt": {
+    "mtime": 1795983257.3669357,
+    "seen": 1795985141.347099,
+    "ast_hash": "176c4a44b86ae20aa9df717d901b9713",
+    "semantic_hash": "176c4a44b86ae20aa9df717d901b9713"
+  },
+  "plugin-api/src/main/java/com/dark/plugin_api/api/DiagApi.kt": {
+    "mtime": 1795983257.3669357,
+    "seen": 1795985141.3471012,
+    "ast_hash": "4adfdd58909d29a766ddd0ed67b4df25",
+    "semantic_hash": "4adfdd58909d29a766ddd0ed67b4df25"
+  },
+  "plugin-api/src/main/java/com/dark/plugin_api/api/HxsApi.kt": {
+    "mtime": 1795983257.367255,
+    "seen": 1795985141.347103,
+    "ast_hash": "2307e0b2e45ad1f8f754aeae9f29fa3c",
+    "semantic_hash": "2307e0b2e45ad1f8f754aeae9f29fa3c"
+  },
+  "plugin-api/src/main/java/com/dark/plugin_api/api/NetworkApi.kt": {
+    "mtime": 1795983257.367255,
+    "seen": 1795985141.3471053,
+    "ast_hash": "b57b8243ce64e757a500d28c18fe305e",
+    "semantic_hash": "b57b8243ce64e757a500d28c18fe305e"
+  },
+  "plugin-api/src/main/java/com/dark/plugin_api/api/OnnxApi.kt": {
+    "mtime": 1795983257.367255,
+    "seen": 1795985141.3471074,
+    "ast_hash": "e2b0a41f4955b8437af5e7cfcd0476cc",
+    "semantic_hash": "e2b0a41f4955b8437af5e7cfcd0476cc"
+  },
+  "plugin-exc/build.gradle.kts": {
+    "mtime": 1795983257.3675578,
+    "seen": 1795985141.3471093,
+    "ast_hash": "17ed484a5bb89263a45c2c22a17dd1d0",
+    "semantic_hash": "17ed484a5bb89263a45c2c22a17dd1d0"
+  },
+  "plugin-exc/src/androidTest/java/com/dark/plugin_exc/ExampleInstrumentedTest.kt": {
+    "mtime": 1795983257.3678796,
+    "seen": 1795985141.3471115,
+    "ast_hash": "662efa11389ea0e183de6b287c241006",
+    "semantic_hash": "662efa11389ea0e183de6b287c241006"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/CapabilityGate.kt": {
+    "mtime": 1795983257.3682754,
+    "seen": 1795985141.3471134,
+    "ast_hash": "90057a6a3555c48d5a06055f05e1089b",
+    "semantic_hash": "90057a6a3555c48d5a06055f05e1089b"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/InstalledPlugin.kt": {
+    "mtime": 1795983257.3684204,
+    "seen": 1795985141.3471155,
+    "ast_hash": "2812101de1a092e9a3029bace6be5046",
+    "semantic_hash": "2812101de1a092e9a3029bace6be5046"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/PluginBundle.kt": {
+    "mtime": 1795983257.3684204,
+    "seen": 1795985141.3471177,
+    "ast_hash": "4a87b876ab55e252b9238343ed18f40f",
+    "semantic_hash": "4a87b876ab55e252b9238343ed18f40f"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/PluginExecutor.kt": {
+    "mtime": 1795983257.3684204,
+    "seen": 1795985141.3471198,
+    "ast_hash": "54f8db6d112df250fa2bb7c8fc95ecef",
+    "semantic_hash": "54f8db6d112df250fa2bb7c8fc95ecef"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/PluginInstance.kt": {
+    "mtime": 1795983257.3684204,
+    "seen": 1795985141.347122,
+    "ast_hash": "0b75911cec1eb4f9333cb0cae21c4a92",
+    "semantic_hash": "0b75911cec1eb4f9333cb0cae21c4a92"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/PluginLoader.kt": {
+    "mtime": 1795983257.3684204,
+    "seen": 1795985141.3471239,
+    "ast_hash": "f9a50069213c2b84b65896d279c64e30",
+    "semantic_hash": "f9a50069213c2b84b65896d279c64e30"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/PluginManifestParser.kt": {
+    "mtime": 1795983257.3684204,
+    "seen": 1795985141.347126,
+    "ast_hash": "a436d5d512f4673a845fc44832ba0598",
+    "semantic_hash": "a436d5d512f4673a845fc44832ba0598"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/PluginRegistry.kt": {
+    "mtime": 1795983257.3684204,
+    "seen": 1795985141.3471282,
+    "ast_hash": "8fc7e8dac92630238b5d5860f1a48e49",
+    "semantic_hash": "8fc7e8dac92630238b5d5860f1a48e49"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/api/HxsApiImpl.kt": {
+    "mtime": 1795983257.3684204,
+    "seen": 1795985141.34713,
+    "ast_hash": "a985d1b175a41848b5c41dfc37011d79",
+    "semantic_hash": "a985d1b175a41848b5c41dfc37011d79"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/api/NetworkApiImpl.kt": {
+    "mtime": 1795983257.3689787,
+    "seen": 1795985141.3471324,
+    "ast_hash": "ea346f0791da4edd84c914aa3f5a0d12",
+    "semantic_hash": "ea346f0791da4edd84c914aa3f5a0d12"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/api/OnnxApiImpl.kt": {
+    "mtime": 1795983257.3689787,
+    "seen": 1795985141.3471344,
+    "ast_hash": "f53d700817fba9ea546b0edc5d88ecfc",
+    "semantic_hash": "f53d700817fba9ea546b0edc5d88ecfc"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/catalog/PluginCatalog.kt": {
+    "mtime": 1795983257.3689787,
+    "seen": 1795985141.3471367,
+    "ast_hash": "6d87b4d251849e403f8574f24658782d",
+    "semantic_hash": "6d87b4d251849e403f8574f24658782d"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/catalog/PluginCatalogClient.kt": {
+    "mtime": 1795983257.3692274,
+    "seen": 1795985141.347139,
+    "ast_hash": "a6f803e15a5735edb3bf954032fdf119",
+    "semantic_hash": "a6f803e15a5735edb3bf954032fdf119"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/ui/PluginContainerActivity.kt": {
+    "mtime": 1795983257.3692274,
+    "seen": 1795985141.3471408,
+    "ast_hash": "be38f5fa0d49326f6856f43eade37982",
+    "semantic_hash": "be38f5fa0d49326f6856f43eade37982"
+  },
+  "plugin-exc/src/main/java/com/dark/plugin_exc/ui/PluginDock.kt": {
+    "mtime": 1795983257.369404,
+    "seen": 1795985141.347143,
+    "ast_hash": "02a68845436356205b756e44d0bbab6e",
+    "semantic_hash": "02a68845436356205b756e44d0bbab6e"
+  },
+  "plugin-exc/src/test/java/com/dark/plugin_exc/ExampleUnitTest.kt": {
+    "mtime": 1795983257.369608,
+    "seen": 1795985141.3471453,
+    "ast_hash": "6953a77b6f5ec8b9649affaa3d75c37b",
+    "semantic_hash": "6953a77b6f5ec8b9649affaa3d75c37b"
+  },
+  "plugins/counter/build.gradle.kts": {
+    "mtime": 1795983257.3699512,
+    "seen": 1795985141.3471472,
+    "ast_hash": "dbe3fdece97bac6fbe72eb814ba36204",
+    "semantic_hash": "dbe3fdece97bac6fbe72eb814ba36204"
+  },
+  "plugins/counter/manifest.json": {
+    "mtime": 1795983257.3699512,
+    "seen": 1795985141.3471494,
+    "ast_hash": "aa440acfd625db9c6d73354fbf4d7fcd",
+    "semantic_hash": "aa440acfd625db9c6d73354fbf4d7fcd"
+  },
+  "plugins/counter/src/main/java/com/dark/plugins/counter/CounterPlugin.kt": {
+    "mtime": 1795983257.3703837,
+    "seen": 1795985141.3471515,
+    "ast_hash": "485f68b2bcd49808452677a77fb52f8f",
+    "semantic_hash": "485f68b2bcd49808452677a77fb52f8f"
+  },
+  "plugins/expense/build.gradle.kts": {
+    "mtime": 1795983257.3707013,
+    "seen": 1795985141.3471537,
+    "ast_hash": "d296b3b0ccfe62b04682549446597dca",
+    "semantic_hash": "d296b3b0ccfe62b04682549446597dca"
+  },
+  "plugins/expense/manifest.json": {
+    "mtime": 1795983257.3707013,
+    "seen": 1795985141.347156,
+    "ast_hash": "af61443dec76287fb4a91c00cb616f68",
+    "semantic_hash": "af61443dec76287fb4a91c00cb616f68"
+  },
+  "plugins/expense/src/main/java/com/dark/plugins/expense/Categories.kt": {
+    "mtime": 1795983257.5380952,
+    "seen": 1795985141.347158,
+    "ast_hash": "f436ffdf207c9b5cfc3047098a2ca0d0",
+    "semantic_hash": "f436ffdf207c9b5cfc3047098a2ca0d0"
+  },
+  "plugins/expense/src/main/java/com/dark/plugins/expense/Categorizer.kt": {
+    "mtime": 1795983257.5382612,
+    "seen": 1795985141.34716,
+    "ast_hash": "bae8f9400abd4caaf8739990a1963b1f",
+    "semantic_hash": "bae8f9400abd4caaf8739990a1963b1f"
+  },
+  "plugins/expense/src/main/java/com/dark/plugins/expense/Embedder.kt": {
+    "mtime": 1795983257.5382612,
+    "seen": 1795985141.347162,
+    "ast_hash": "d944f11400da8e6f2119d0ab06e4c4dd",
+    "semantic_hash": "d944f11400da8e6f2119d0ab06e4c4dd"
+  },
+  "plugins/expense/src/main/java/com/dark/plugins/expense/ExpenseApp.kt": {
+    "mtime": 1795983257.5382612,
+    "seen": 1795985141.3471642,
+    "ast_hash": "a7ee6b1d84d072ae5c88a7922ea14d5a",
+    "semantic_hash": "a7ee6b1d84d072ae5c88a7922ea14d5a"
+  },
+  "plugins/expense/src/main/java/com/dark/plugins/expense/ExpensePlugin.kt": {
+    "mtime": 1795983257.5382612,
+    "seen": 1795985141.3471668,
+    "ast_hash": "4589e5448141e5cc2e6835c2c70fb2eb",
+    "semantic_hash": "4589e5448141e5cc2e6835c2c70fb2eb"
+  },
+  "plugins/expense/src/main/java/com/dark/plugins/expense/ExpenseStore.kt": {
+    "mtime": 1795983257.5382612,
+    "seen": 1795985141.3471687,
+    "ast_hash": "44f8e270b45fd3414612664f1c955acc",
+    "semantic_hash": "44f8e270b45fd3414612664f1c955acc"
+  },
+  "plugins/expense/src/main/java/com/dark/plugins/expense/ExpenseTheme.kt": {
+    "mtime": 1795983257.5382612,
+    "seen": 1795985141.3471708,
+    "ast_hash": "68d058dbe2b582de1aef4adfeac75c9d",
+    "semantic_hash": "68d058dbe2b582de1aef4adfeac75c9d"
+  },
+  "plugins/expense/src/main/java/com/dark/plugins/expense/WordPieceTokenizer.kt": {
+    "mtime": 1795983257.5382612,
+    "seen": 1795985141.347173,
+    "ast_hash": "60c3a8a64fbc8379ff6fc8e7d184be7b",
+    "semantic_hash": "60c3a8a64fbc8379ff6fc8e7d184be7b"
+  },
+  "plugins/notes/build.gradle.kts": {
+    "mtime": 1795983257.5406597,
+    "seen": 1795985141.347175,
+    "ast_hash": "068d64ffe717c6cc9e5efa98522a62dc",
+    "semantic_hash": "068d64ffe717c6cc9e5efa98522a62dc"
+  },
+  "plugins/notes/manifest.json": {
+    "mtime": 1795983257.5406597,
+    "seen": 1795985141.347177,
+    "ast_hash": "c0c8bb02624bcf6889fc370f00500382",
+    "semantic_hash": "c0c8bb02624bcf6889fc370f00500382"
+  },
+  "plugins/notes/src/main/java/com/dark/plugins/notes/NotesPlugin.kt": {
+    "mtime": 1795983257.5412629,
+    "seen": 1795985141.347179,
+    "ast_hash": "4e48ae467a56cdfa121f8f51d4b53bd1",
+    "semantic_hash": "4e48ae467a56cdfa121f8f51d4b53bd1"
+  },
+  "settings.gradle.kts": {
+    "mtime": 1795983257.5412629,
+    "seen": 1795985141.347181,
+    "ast_hash": "50f2b336b2f718501235086877dfa625",
+    "semantic_hash": "50f2b336b2f718501235086877dfa625"
+  }
+}
