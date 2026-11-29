@@ -1,0 +1,32 @@
+# Build artifacts and Gradle caches
+.gradle/
+build/
+**/build/
+.cxx/
+**/.cxx/
+local.properties
+
+# Prebuilt native archives and binary assets
+libs/*.aar
+*.aar
+*.so
+*.apk
+*.aab
+*.onnx
+*.gguf
+*.bin
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp3
+*.ogg
+*.wav
+*.ttf
+*.otf
+*.pem
+
+# IDE and VCS metadata
+.idea/
+.git/
+*.iml
