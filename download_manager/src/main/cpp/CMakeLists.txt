@@ -1,6 +1,12 @@
 cmake_minimum_required(VERSION 3.31.4)
 project("download_manager" CXX)
 
+find_program(CCACHE_PROGRAM ccache)
+if(CCACHE_PROGRAM)
+    set(CMAKE_C_COMPILER_LAUNCHER "${CCACHE_PROGRAM}" CACHE STRING "" FORCE)
+    set(CMAKE_CXX_COMPILER_LAUNCHER "${CCACHE_PROGRAM}" CACHE STRING "" FORCE)
+endif()
+
 add_library(${CMAKE_PROJECT_NAME} SHARED
     download_engine.cpp
     persistence.cpp

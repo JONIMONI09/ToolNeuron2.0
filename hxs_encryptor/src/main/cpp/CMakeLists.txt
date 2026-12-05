@@ -1,6 +1,12 @@
 cmake_minimum_required(VERSION 3.22.1)
 project("hxs_encryptor")
 
+find_program(CCACHE_PROGRAM ccache)
+if(CCACHE_PROGRAM)
+    set(CMAKE_C_COMPILER_LAUNCHER "${CCACHE_PROGRAM}" CACHE STRING "" FORCE)
+    set(CMAKE_CXX_COMPILER_LAUNCHER "${CCACHE_PROGRAM}" CACHE STRING "" FORCE)
+endif()
+
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
@@ -30,6 +36,7 @@ FetchContent_Declare(
     liboqs
     GIT_REPOSITORY https://github.com/open-quantum-safe/liboqs.git
     GIT_TAG        0.12.0
+    GIT_SHALLOW    TRUE
 )
 FetchContent_MakeAvailable(liboqs)
 

@@ -1,6 +1,12 @@
 cmake_minimum_required(VERSION 3.22.1)
 project("hxs")
 
+find_program(CCACHE_PROGRAM ccache)
+if(CCACHE_PROGRAM)
+    set(CMAKE_C_COMPILER_LAUNCHER "${CCACHE_PROGRAM}" CACHE STRING "" FORCE)
+    set(CMAKE_CXX_COMPILER_LAUNCHER "${CCACHE_PROGRAM}" CACHE STRING "" FORCE)
+endif()
+
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
@@ -9,6 +15,7 @@ FetchContent_Declare(
     lz4
     GIT_REPOSITORY https://github.com/lz4/lz4.git
     GIT_TAG        v1.10.0
+    GIT_SHALLOW    TRUE
     SOURCE_SUBDIR  build/cmake
 )
 set(LZ4_BUILD_CLI         OFF CACHE BOOL "" FORCE)
