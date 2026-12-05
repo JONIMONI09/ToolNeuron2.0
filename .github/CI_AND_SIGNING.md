@@ -45,13 +45,21 @@ Delete `keystore.b64` afterwards, and store `toolneuron-release.jks` + its passw
 
 ---
 
+## CI Caching & Parallel Builds
+
+To keep builds fast, `.github/workflows/android-ci.yml` runs **Unit Tests**, **Build & Sign Release APK**, and **Build Debug APK** in parallel with:
+- **Gradle Build Cache + Parallel Execution** (`org.gradle.caching=true`, `org.gradle.parallel=true`, restored via `gradle/actions/setup-gradle@v6`).
+- **Native `.cxx` Build-Tree Caching** (`actions/cache@v6`), preserving CMake `FetchContent` checkouts (BoringSSL, liboqs, lz4, cpp-httplib, nlohmann/json) and Ninja artifacts across runs.
+- **`ccache` Compiler Caching** (`actions/cache@v6`), speeding up incremental C/C++ rebuilds whenever native files or flags change.
+
+---
+
 ## Downloading Built APKs
 
-1. **From any GitHub Actions run**: Open **Actions → Android CI & APK Build → latest run → Artifacts → `ToolNeuron-v...-APKs`** and download the `.zip` containing:
-   - `ToolNeuron-v<version>-<sha>-release.apk` (when the 4 signing secrets are configured)
-   - `ToolNeuron-v<version>-<sha>-debug.apk`
-   - `SHA256SUMS.txt`
+1. **From any GitHub Actions run**: Open **Actions → Android CI & APK Build → latest run → Artifacts**:
+   - **`ToolNeuron-v<version>-<sha>-release-APK`** — contains `ToolNeuron-v<version>-<sha>-release.apk` (persistently signed) and `SHA256SUMS-release.txt`
+   - **`ToolNeuron-v<version>-<sha>-debug-APK`** — contains `ToolNeuron-v<version>-<sha>-debug.apk` and `SHA256SUMS-debug.txt`
 2. **From GitHub Releases**:
    - Push a tag like `git tag v3.0.1 && git push origin v3.0.1`, **or**
-   - Go to **Actions → Android CI & APK Build → Run workflow**, check **Publish built APK(s) as a GitHub Release**, and click **Run workflow**.
+   - Go to **Actions → Android CI & APK Build → Run workflow**, check **Publish built APK(s) as a GitHub Release**, and click **Run workflow** (combines both APKs + `SHA256SUMS.txt`).
 3. **Verify certificate consistency**: Every CI run prints `apksigner verify --print-certs` in the Job Summary so you can confirm the SHA-256 certificate digest never changes across builds.

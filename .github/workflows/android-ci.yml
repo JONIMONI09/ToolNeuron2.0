@@ -44,50 +44,59 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up JDK 21
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
 
       - name: Run unit tests across all modules
-        run: ./gradlew testDebugUnitTest --no-daemon -I .github/gradle/maven-mirror.init.gradle
+        run: >
+          ./gradlew testDebugUnitTest --build-cache --parallel --no-daemon
+          -Dorg.gradle.jvmargs="-Xmx6g -XX:+UseParallelGC -Dfile.encoding=UTF-8"
+          -I .github/gradle/maven-mirror.init.gradle
 
       - name: Upload unit test report on failure
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: unit-test-report
           path: app/build/reports/tests/testDebugUnitTest/
           retention-days: 7
 
-  build-apk:
-    name: Build & Sign APKs
-    needs: unit-tests
+  build-release-apk:
+    name: Build & Sign Release APK
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
+    env:
+      CCACHE_DIR: ${{ github.workspace }}/../.ccache-release
+      CCACHE_MAXSIZE: 1G
+      CCACHE_COMPRESS: "true"
+      CCACHE_BASEDIR: ${{ github.workspace }}
+      CCACHE_NOHASHDIR: "true"
+      CCACHE_SLOPPINESS: pch_defines,time_macros,include_file_mtime,include_file_ctime
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up JDK 21
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "21"
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
 
-      - name: Install native build dependencies (BoringSSL / liboqs)
+      - name: Install native build dependencies (BoringSSL / liboqs / ccache)
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ninja-build perl golang-go
+          sudo apt-get install -y -qq ninja-build perl golang-go ccache
 
       - name: Install Android SDK, Build-Tools 36, NDK 28.2 & CMake 3.31.4
         run: |
@@ -97,6 +106,27 @@ jobs:
             "build-tools;36.0.0" \
             "ndk;28.2.13676358" \
             "cmake;3.31.4"
+
+      - name: Restore native .cxx build cache (release)
+        uses: actions/cache@v6
+        with:
+          path: |
+            hxs_encryptor/.cxx
+            hxs/.cxx
+            native-server/.cxx
+            download_manager/.cxx
+            networking/.cxx
+          key: cxx-v1-${{ runner.os }}-release-${{ hashFiles('**/CMakeLists.txt', '**/src/main/cpp/**', 'hxs_encryptor/build.gradle.kts', 'hxs/build.gradle.kts', 'native-server/build.gradle.kts', 'download_manager/build.gradle.kts', 'networking/build.gradle.kts') }}
+          restore-keys: |
+            cxx-v1-${{ runner.os }}-release-
+
+      - name: Restore ccache compiler cache (release)
+        uses: actions/cache@v6
+        with:
+          path: ${{ env.CCACHE_DIR }}
+          key: ccache-v1-${{ runner.os }}-release-${{ hashFiles('**/CMakeLists.txt', '**/src/main/cpp/**', 'hxs_encryptor/build.gradle.kts', 'hxs/build.gradle.kts', 'native-server/build.gradle.kts', 'download_manager/build.gradle.kts', 'networking/build.gradle.kts') }}
+          restore-keys: |
+            ccache-v1-${{ runner.os }}-release-
 
       - name: Read app version metadata
         id: version
@@ -125,11 +155,8 @@ jobs:
             echo "Persistent release keystore decoded successfully."
           else
             echo "enabled=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::Release signing secrets (TN_KEYSTORE_BASE64, TN_KEYSTORE_PASSWORD, TN_KEY_ALIAS, TN_KEY_PASSWORD) are not configured yet. Skipping signed Release APK to avoid generating throwaway keys; building Debug APK only."
+            echo "::notice::Release signing secrets (TN_KEYSTORE_BASE64, TN_KEYSTORE_PASSWORD, TN_KEY_ALIAS, TN_KEY_PASSWORD) are not configured yet. Skipping signed Release APK to avoid generating throwaway keys."
           fi
-
-      - name: Build Debug APK
-        run: ./gradlew :app:assembleDebug --no-daemon -I .github/gradle/maven-mirror.init.gradle
 
       - name: Build Signed Release APK (using single persistent keystore)
         if: steps.signing.outputs.enabled == 'true'
@@ -138,50 +165,42 @@ jobs:
           TN_KEYSTORE_PASSWORD: ${{ secrets.TN_KEYSTORE_PASSWORD }}
           TN_KEY_ALIAS: ${{ secrets.TN_KEY_ALIAS }}
           TN_KEY_PASSWORD: ${{ secrets.TN_KEY_PASSWORD }}
-        run: ./gradlew :app:assembleRelease --no-daemon -I .github/gradle/maven-mirror.init.gradle
+        run: |
+          ccache -z
+          ./gradlew :app:assembleRelease --build-cache --parallel --no-daemon \
+            -Dorg.gradle.jvmargs="-Xmx6g -XX:+UseParallelGC -Dfile.encoding=UTF-8" \
+            -I .github/gradle/maven-mirror.init.gradle
+          ccache -s
 
-      - name: Collect APKs, verify signature & compute SHA-256 checksums
-        id: dist
+      - name: Verify persistent signature & compute Release SHA-256
+        if: steps.signing.outputs.enabled == 'true'
         run: |
           mkdir -p dist
           VER="${{ steps.version.outputs.name }}"
           SHA="${{ steps.version.outputs.sha }}"
           APKSIGNER="$ANDROID_HOME/build-tools/36.0.0/apksigner"
 
-          DEBUG_SRC=$(find app/build/outputs/apk/debug -maxdepth 2 -name "*.apk" | head -n 1)
-          if [ -n "$DEBUG_SRC" ]; then
-            cp "$DEBUG_SRC" "dist/ToolNeuron-v${VER}-${SHA}-debug.apk"
+          RELEASE_SRC=$(find app/build/outputs/apk/release -maxdepth 2 -name "*.apk" ! -name "*-unsigned.apk" | head -n 1)
+          if [ -z "$RELEASE_SRC" ]; then
+            echo "::error::Expected a signed release APK, but none was found."
+            exit 1
           fi
+          OUT_REL="dist/ToolNeuron-v${VER}-${SHA}-release.apk"
+          cp "$RELEASE_SRC" "$OUT_REL"
 
-          if [ "${{ steps.signing.outputs.enabled }}" = "true" ]; then
-            RELEASE_SRC=$(find app/build/outputs/apk/release -maxdepth 2 -name "*.apk" ! -name "*-unsigned.apk" | head -n 1)
-            if [ -z "$RELEASE_SRC" ]; then
-              echo "::error::Expected a signed release APK, but none was found."
-              exit 1
-            fi
-            OUT_REL="dist/ToolNeuron-v${VER}-${SHA}-release.apk"
-            cp "$RELEASE_SRC" "$OUT_REL"
-            echo "Verifying persistent release signature..."
-            CERT_INFO=$("$APKSIGNER" verify --print-certs "$OUT_REL")
-            echo "$CERT_INFO"
-            {
-              echo "### Signed Release Certificate"
-              echo '```text'
-              echo "$CERT_INFO"
-              echo '```'
-            } >> "$GITHUB_STEP_SUMMARY"
-          else
-            {
-              echo "### Release Signing Not Configured Yet"
-              echo "Set the 4 repository secrets (\`TN_KEYSTORE_BASE64\`, \`TN_KEYSTORE_PASSWORD\`, \`TN_KEY_ALIAS\`, \`TN_KEY_PASSWORD\`) once — see \`.github/CI_AND_SIGNING.md\`. CI intentionally never generates a random key so in-place phone updates always work."
-            } >> "$GITHUB_STEP_SUMMARY"
-          fi
+          echo "Verifying persistent release signature..."
+          CERT_INFO=$("$APKSIGNER" verify --print-certs "$OUT_REL")
+          echo "$CERT_INFO"
 
-          (cd dist && sha256sum *.apk > SHA256SUMS.txt)
+          (cd dist && sha256sum *.apk > SHA256SUMS-release.txt)
           {
-            echo "### Built APK Artifacts"
+            echo "### Signed Release Certificate"
             echo '```text'
-            cat dist/SHA256SUMS.txt
+            echo "$CERT_INFO"
+            echo '```'
+            echo "### Release APK Artifact"
+            echo '```text'
+            cat dist/SHA256SUMS-release.txt
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -189,24 +208,149 @@ jobs:
         if: always()
         run: rm -f "${RUNNER_TEMP}/tn-release.jks"
 
-      - name: Upload downloadable APK artifacts
-        uses: actions/upload-artifact@v4
+      - name: Upload downloadable Release APK artifact
+        if: steps.signing.outputs.enabled == 'true'
+        uses: actions/upload-artifact@v7
         with:
-          name: ToolNeuron-v${{ steps.version.outputs.name }}-${{ steps.version.outputs.sha }}-APKs
+          name: ToolNeuron-v${{ steps.version.outputs.name }}-${{ steps.version.outputs.sha }}-release-APK
           path: dist/*
           retention-days: 30
 
-      - name: Publish GitHub Release (on v* tag or manual release trigger)
-        if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.create_release == true)
+  build-debug-apk:
+    name: Build Debug APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CCACHE_DIR: ${{ github.workspace }}/../.ccache-debug
+      CCACHE_MAXSIZE: 1G
+      CCACHE_COMPRESS: "true"
+      CCACHE_BASEDIR: ${{ github.workspace }}
+      CCACHE_NOHASHDIR: "true"
+      CCACHE_SLOPPINESS: pch_defines,time_macros,include_file_mtime,include_file_ctime
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Install native build dependencies (BoringSSL / liboqs / ccache)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ninja-build perl golang-go ccache
+
+      - name: Install Android SDK, Build-Tools 36, NDK 28.2 & CMake 3.31.4
+        run: |
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null 2>&1 || true
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
+            "platforms;android-37.0" \
+            "build-tools;36.0.0" \
+            "ndk;28.2.13676358" \
+            "cmake;3.31.4"
+
+      - name: Restore native .cxx build cache (debug)
+        uses: actions/cache@v6
+        with:
+          path: |
+            hxs_encryptor/.cxx
+            hxs/.cxx
+            native-server/.cxx
+            download_manager/.cxx
+            networking/.cxx
+          key: cxx-v1-${{ runner.os }}-debug-${{ hashFiles('**/CMakeLists.txt', '**/src/main/cpp/**', 'hxs_encryptor/build.gradle.kts', 'hxs/build.gradle.kts', 'native-server/build.gradle.kts', 'download_manager/build.gradle.kts', 'networking/build.gradle.kts') }}
+          restore-keys: |
+            cxx-v1-${{ runner.os }}-debug-
+
+      - name: Restore ccache compiler cache (debug)
+        uses: actions/cache@v6
+        with:
+          path: ${{ env.CCACHE_DIR }}
+          key: ccache-v1-${{ runner.os }}-debug-${{ hashFiles('**/CMakeLists.txt', '**/src/main/cpp/**', 'hxs_encryptor/build.gradle.kts', 'hxs/build.gradle.kts', 'native-server/build.gradle.kts', 'download_manager/build.gradle.kts', 'networking/build.gradle.kts') }}
+          restore-keys: |
+            ccache-v1-${{ runner.os }}-debug-
+
+      - name: Read app version metadata
+        id: version
+        run: |
+          VER_NAME=$(grep -E '^tn\.versionName=' gradle.properties | cut -d'=' -f2 | tr -d '[:space:]')
+          VER_CODE=$(grep -E '^tn\.versionCode=' gradle.properties | cut -d'=' -f2 | tr -d '[:space:]')
+          SHORT_SHA="${GITHUB_SHA::7}"
+          echo "name=${VER_NAME:-3.0}" >> "$GITHUB_OUTPUT"
+          echo "code=${VER_CODE:-31}" >> "$GITHUB_OUTPUT"
+          echo "sha=${SHORT_SHA}" >> "$GITHUB_OUTPUT"
+
+      - name: Build Debug APK
+        run: |
+          ccache -z
+          ./gradlew :app:assembleDebug --build-cache --parallel --no-daemon \
+            -Dorg.gradle.jvmargs="-Xmx6g -XX:+UseParallelGC -Dfile.encoding=UTF-8" \
+            -I .github/gradle/maven-mirror.init.gradle
+          ccache -s
+
+      - name: Collect Debug APK & compute SHA-256
+        run: |
+          mkdir -p dist
+          VER="${{ steps.version.outputs.name }}"
+          SHA="${{ steps.version.outputs.sha }}"
+          DEBUG_SRC=$(find app/build/outputs/apk/debug -maxdepth 2 -name "*.apk" | head -n 1)
+          if [ -z "$DEBUG_SRC" ]; then
+            echo "::error::Expected a debug APK, but none was found."
+            exit 1
+          fi
+          cp "$DEBUG_SRC" "dist/ToolNeuron-v${VER}-${SHA}-debug.apk"
+          (cd dist && sha256sum *.apk > SHA256SUMS-debug.txt)
+          {
+            echo "### Debug APK Artifact"
+            echo '```text'
+            cat dist/SHA256SUMS-debug.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload downloadable Debug APK artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: ToolNeuron-v${{ steps.version.outputs.name }}-${{ steps.version.outputs.sha }}-debug-APK
+          path: dist/*
+          retention-days: 30
+
+  publish-release:
+    name: Publish GitHub Release
+    needs: [unit-tests, build-release-apk, build-debug-apk]
+    if: startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.create_release == true)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Download built APK artifacts
+        uses: actions/download-artifact@v8
+        with:
+          pattern: ToolNeuron-v*-APK
+          path: dist
+          merge-multiple: true
+
+      - name: Compute combined SHA-256 checksums
+        run: |
+          cd dist
+          rm -f SHA256SUMS*.txt
+          sha256sum *.apk > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Publish GitHub Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          SHORT_SHA="${GITHUB_SHA::7}"
           if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
             TAG="${GITHUB_REF#refs/tags/}"
           elif [ -n "${{ inputs.release_tag }}" ]; then
             TAG="${{ inputs.release_tag }}"
           else
-            TAG="dev-${{ steps.version.outputs.sha }}"
+            TAG="dev-${SHORT_SHA}"
           fi
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" dist/* --clobber
