@@ -3,6 +3,7 @@ name: Android CI & APK Build
 on:
   push:
     branches:
+      - main
       - re-write
       - dev/all-in-one
       - "fix/**"
@@ -13,6 +14,7 @@ on:
       - "v*"
   pull_request:
     branches:
+      - main
       - re-write
       - dev/all-in-one
   workflow_dispatch:
